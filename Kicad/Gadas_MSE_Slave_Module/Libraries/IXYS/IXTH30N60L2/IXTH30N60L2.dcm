@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP IXTH30N60L2
+D Trans MOSFET N-CH 600V 30A 3-Pin(3+Tab) TO-247AD
+K
+F https://www.littelfuse.com/~/media/electronics/datasheets/discrete_mosfets/littelfuse_discrete_mosfets_n-channel_linear_ixt_30n60_datasheet.pdf.pdf
+$ENDCMP
+#
+#End Doc Library

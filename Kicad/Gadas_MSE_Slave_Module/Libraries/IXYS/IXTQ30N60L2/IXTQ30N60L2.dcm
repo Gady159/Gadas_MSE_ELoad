@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP IXTQ30N60L2
+D Disc Mosfet N-CH Linear L2 TO-3P (3) / TUBE
+K
+F https://www.mouser.jp/datasheet/2/240/ixyss03896_1-2272260.pdfia/electronics/datasheets/discrete_mosfets/littelfuse_discrete_mosfets_n-channel_linear_ixt_30n60_datasheet.pdf.pdf
+$ENDCMP
+#
+#End Doc Library

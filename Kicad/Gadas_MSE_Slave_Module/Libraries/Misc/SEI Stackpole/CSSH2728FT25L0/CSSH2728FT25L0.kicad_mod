@@ -1,0 +1,181 @@
+(footprint "CSSH2728FT25L0"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "CSSH2728")
+	(tags "Resistor")
+	(property "Reference" "R**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "ac8d8e3c-1760-4299-90d4-31037c8ddc8f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "RESC6772X124N"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "5799912b-f7c0-4789-aceb-beb66b5680ae")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e63211a7-4720-496c-8f51-85279dc55b59")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7225df54-5e61-4ad1-9317-d26d57e0397e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start 0 -3.495)
+		(end 0 3.495)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d338a30c-7333-4eee-9367-502f0938cb45")
+	)
+	(fp_line
+		(start -4.075 -4)
+		(end 4.075 -4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4368943b-4372-47d0-85ff-5bf76d059a80")
+	)
+	(fp_line
+		(start -4.075 4)
+		(end -4.075 -4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "14aa2490-3721-47a1-b013-a6fc48835f28")
+	)
+	(fp_line
+		(start 4.075 -4)
+		(end 4.075 4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ccef51ed-9432-4056-9c5c-37b9f8e7ae0f")
+	)
+	(fp_line
+		(start 4.075 4)
+		(end -4.075 4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "054eec93-1702-4a0f-abc5-e85bf045429a")
+	)
+	(fp_line
+		(start -3.355 -3.595)
+		(end 3.355 -3.595)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4493379a-84a9-43b5-906d-c49a553f6d28")
+	)
+	(fp_line
+		(start -3.355 3.595)
+		(end -3.355 -3.595)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0f6fdfc5-c55b-4fd5-bbcd-56ba77e36c62")
+	)
+	(fp_line
+		(start 3.355 -3.595)
+		(end 3.355 3.595)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "17c8ef6c-e688-488e-91f6-5f3d17c47e86")
+	)
+	(fp_line
+		(start 3.355 3.595)
+		(end -3.355 3.595)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b945abd7-1db5-4595-8a83-128deb503769")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "c5cbcb1a-64b9-4294-b594-6de08ffc07cb")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -2.9 0)
+		(size 1.85 7.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0ea5742d-b335-45ea-84d0-657a16d7fe5e")
+	)
+	(pad "2" smd rect
+		(at 2.9 0)
+		(size 1.85 7.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a82fc3d6-41f8-484c-af66-077039c147f6")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/Libraries/Misc/SEI Stackpole/CSSH2728FT25L0/CSSH2728FT25L0.STEP"
+		(offset
+			(xyz -3.34 3.58 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)

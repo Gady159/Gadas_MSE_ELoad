@@ -1,0 +1,227 @@
+(footprint "FKP2O111001I00JSSD"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(tags "FKP2O111001I00JSSD ")
+	(property "Reference" "REF**"
+		(at 2.5 0 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "034b6cbf-edef-4193-b412-d4a1333267ce")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "FKP2_06.5WX08.0HX07.2L_WIM"
+		(at 2.5 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "7aa01c61-4ac5-47ed-b66b-a2e52d2b05f7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d11d319f-4ee1-40db-901f-2ba409f4662b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dab02a42-6ae7-4c0b-9058-be4c235d6c3b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -1.2211 -3.3782)
+		(end -1.2211 3.3782)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e2a308b6-1552-403e-8f60-4f101d0590f4")
+	)
+	(fp_line
+		(start 6.2211 -3.3782)
+		(end -1.2211 -3.3782)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ac99f564-99fd-4c70-b5be-c888250cdd3f")
+	)
+	(fp_line
+		(start 6.2211 -3.3782)
+		(end 6.2211 3.3782)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b30ad7ea-6ba3-4285-9501-2cef5fa5048c")
+	)
+	(fp_line
+		(start 6.2211 3.3782)
+		(end -1.2211 3.3782)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bd9772c8-2b8d-45b6-b279-607f0e0c404e")
+	)
+	(fp_line
+		(start -1.3481 -3.5052)
+		(end 6.3481 -3.5052)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d3f9adc3-e233-4543-a58c-d315025bde40")
+	)
+	(fp_line
+		(start -1.3481 3.5052)
+		(end -1.3481 -3.5052)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "544747ac-e6a1-41f1-814b-b38c4d833e9d")
+	)
+	(fp_line
+		(start 6.3481 -3.5052)
+		(end 6.3481 3.5052)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6b8f5423-e403-4874-80dd-29c831e2e500")
+	)
+	(fp_line
+		(start 6.3481 3.5052)
+		(end -1.3481 3.5052)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e0ae05b5-d1cd-49dd-aef3-20c168379151")
+	)
+	(fp_line
+		(start -1.0941 -3.2512)
+		(end -1.0941 3.2512)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d6512c8a-5f3c-4d03-8de1-edd9f0318e0a")
+	)
+	(fp_line
+		(start 6.0941 -3.2512)
+		(end -1.0941 -3.2512)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5351a553-8de6-4ac7-bc3f-2d67bc2cb6fb")
+	)
+	(fp_line
+		(start 6.0941 -3.2512)
+		(end 6.0941 3.2512)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "32d73d22-2cdf-4e8b-8b45-1d3456b5dd3c")
+	)
+	(fp_line
+		(start 6.0941 3.2512)
+		(end -1.0941 3.2512)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "31ca4599-51b5-47f7-856a-3645c9354bee")
+	)
+	(fp_circle
+		(center -0.5861 0)
+		(end -0.5861 0)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "2c505720-6827-4bbc-8b00-f63a3655a35f")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 2.5 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "4f90c3c9-7dcc-40dd-b3b9-3ede4c8228cc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 1.27 1.27)
+		(drill 0.762)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "2174fe72-e428-497b-a26e-6e576680a924")
+	)
+	(pad "2" thru_hole circle
+		(at 5 0)
+		(size 1.27 1.27)
+		(drill 0.762)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a28fc58d-f84c-4134-916a-e32ec4dc0963")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/Libraries/WIMA/FKP2O111001I00JSSD/FKP2O111001I00JSSD.stp"
+		(offset
+			(xyz 2.5 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)

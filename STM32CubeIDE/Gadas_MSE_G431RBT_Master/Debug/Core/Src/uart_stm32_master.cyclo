@@ -1,0 +1,7 @@
+../Core/Src/uart_stm32_master.c:26:16:calc_crc	2
+../Core/Src/uart_stm32_master.c:38:15:GetSlotFromStart	3
+../Core/Src/uart_stm32_master.c:54:6:UART_STM32_Master_Init	1
+../Core/Src/uart_stm32_master.c:69:6:Master_Transmit	2
+../Core/Src/uart_stm32_master.c:96:6:Master_Receive	7
+../Core/Src/uart_stm32_master.c:135:6:HAL_UARTEx_RxEventCallback	7
+../Core/Src/uart_stm32_master.c:170:24:UART_Get_All_Slave_Data	1

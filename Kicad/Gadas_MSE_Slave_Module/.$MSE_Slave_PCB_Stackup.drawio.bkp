@@ -1,0 +1,64 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.6 Chrome/144.0.7559.236 Electron/40.8.4 Safari/537.36" version="29.6.6">
+  <diagram name="Stránka-1" id="Gc7jebqzEN66tc18ewCM">
+    <mxGraphModel dx="792" dy="467" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="hras9Mn1-qgeCKGehBN2-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FF0000;strokeColor=#FF0000;fontStyle=1;fontColor=#FFFFFF;" value="&lt;font style=&quot;font-size: 20px;&quot; face=&quot;CMU Serif&quot;&gt;F Cu&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="280" x="120" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="hras9Mn1-qgeCKGehBN2-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontStyle=1;fontColor=#EEEEEE;" value="" vertex="1">
+          <mxGeometry height="20" width="280" x="120" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="hras9Mn1-qgeCKGehBN2-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#66FF66;strokeColor=#66FF66;fontStyle=1;fontColor=#000000;" value="&lt;font style=&quot;font-size: 20px;&quot; face=&quot;CMU Serif&quot;&gt;In1 Cu&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="280" x="120" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="hras9Mn1-qgeCKGehBN2-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#888888;strokeColor=#888888;fontStyle=1;fontColor=#EEEEEE;" value="" vertex="1">
+          <mxGeometry height="40" width="280" x="120" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="hras9Mn1-qgeCKGehBN2-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CC6600;strokeColor=#CC6600;fontStyle=1;fontColor=#000000;" value="&lt;font style=&quot;font-size: 20px;&quot; face=&quot;CMU Serif&quot;&gt;In2 Cu&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="280" x="120" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="hras9Mn1-qgeCKGehBN2-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontStyle=1;fontColor=#EEEEEE;" value="" vertex="1">
+          <mxGeometry height="20" width="280" x="120" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="hras9Mn1-qgeCKGehBN2-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#33FFFF;strokeColor=#33FFFF;fontStyle=1;fontColor=#000000;" value="&lt;font style=&quot;font-size: 20px;&quot; face=&quot;CMU Serif&quot;&gt;In3 Cu&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="280" x="120" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="hras9Mn1-qgeCKGehBN2-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#888888;strokeColor=#888888;fontStyle=1;fontColor=#EEEEEE;" value="" vertex="1">
+          <mxGeometry height="40" width="280" x="120" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="hras9Mn1-qgeCKGehBN2-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FF3399;strokeColor=#FF3399;fontStyle=1;fontColor=#000000;" value="&lt;font style=&quot;font-size: 20px;&quot; face=&quot;CMU Serif&quot;&gt;In4 Cu&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="280" x="120" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="hras9Mn1-qgeCKGehBN2-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontStyle=1;fontColor=#EEEEEE;" value="" vertex="1">
+          <mxGeometry height="20" width="280" x="120" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="hras9Mn1-qgeCKGehBN2-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#007FFF;strokeColor=#007FFF;fontStyle=1;fontColor=#000000;" value="&lt;font style=&quot;font-size: 20px;&quot; face=&quot;CMU Serif&quot;&gt;B Cu&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="280" x="120" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="hras9Mn1-qgeCKGehBN2-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=20;fontFamily=CMU Serif;" value="F Součástky + signal vodiče" vertex="1">
+          <mxGeometry height="40" width="320" x="400" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="hras9Mn1-qgeCKGehBN2-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#CCFFCC;strokeColor=#009900;fontSize=20;fontFamily=CMU Serif;" value="iso_GND" vertex="1">
+          <mxGeometry height="40" width="320" x="400" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="hras9Mn1-qgeCKGehBN2-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#CCFFFF;strokeColor=#33FFFF;fontSize=20;fontFamily=CMU Serif;" value="iso_3V3 + power" vertex="1">
+          <mxGeometry height="40" width="320" x="400" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="hras9Mn1-qgeCKGehBN2-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#fad7ac;strokeColor=#b46504;fontSize=20;fontFamily=CMU Serif;" value="signal" vertex="1">
+          <mxGeometry height="40" width="320" x="400" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="hras9Mn1-qgeCKGehBN2-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#FFCCFF;strokeColor=#FF33FF;fontSize=20;fontFamily=CMU Serif;" value="iso_GND" vertex="1">
+          <mxGeometry height="40" width="320" x="400" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="hras9Mn1-qgeCKGehBN2-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=20;fontFamily=CMU Serif;" value="B Součástky + signal vodiče" vertex="1">
+          <mxGeometry height="40" width="320" x="400" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="hras9Mn1-qgeCKGehBN2-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=9;fillColor=none;strokeColor=#009900;" value="x" vertex="1">
+          <mxGeometry height="380" width="280" x="120" y="360" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

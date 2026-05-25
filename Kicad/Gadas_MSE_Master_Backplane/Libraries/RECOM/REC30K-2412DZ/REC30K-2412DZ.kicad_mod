@@ -1,0 +1,247 @@
+(footprint "REC30K-2412DZ"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "REC30K")
+	(tags "Power Supply")
+	(property "Reference" "PS**"
+		(at 10.16 -2.54 0)
+		(layer "F.SilkS")
+		(uuid "e9151e0a-712f-4927-94ec-c4928544ad08")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "REC30K"
+		(at 10.16 -2.54 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "b7713105-e11e-4516-a22c-15747acef416")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "836535cf-9779-4d89-9dbe-22e3fcd57916")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a81d835d-75d4-4320-be0a-8cf1624f1e3d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -2.54 -15.24)
+		(end 22.86 -15.24)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3d814b7a-949b-4736-8c5f-b72bda5fe973")
+	)
+	(fp_line
+		(start -2.54 10.16)
+		(end -2.54 -15.24)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "860ca2a9-cf1f-47cf-a1de-ac9063fe0856")
+	)
+	(fp_line
+		(start 22.86 -15.24)
+		(end 22.86 10.16)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6fac49d9-74a6-482c-9da8-702371c42403")
+	)
+	(fp_line
+		(start 22.86 10.16)
+		(end -2.54 10.16)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "396c622d-147c-487d-b913-f1ffae449752")
+	)
+	(fp_line
+		(start -3.54 -16.24)
+		(end 23.86 -16.24)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "fb58a7c6-595f-43ff-9508-40a0cbf2b081")
+	)
+	(fp_line
+		(start -3.54 11.16)
+		(end -3.54 -16.24)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f6cf63f2-73a7-490e-9ef3-6e677408bf59")
+	)
+	(fp_line
+		(start 23.86 -16.24)
+		(end 23.86 11.16)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "7c7401ff-e39e-45a3-afea-cf58a204a2b6")
+	)
+	(fp_line
+		(start 23.86 11.16)
+		(end -3.54 11.16)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6abbbb68-3efa-449a-a374-d9d26f895e16")
+	)
+	(fp_line
+		(start -2.54 -15.24)
+		(end 22.86 -15.24)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7a6c631b-ce07-4439-b0bc-1f0767058c0f")
+	)
+	(fp_line
+		(start -2.54 10.16)
+		(end -2.54 -15.24)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0ffde0b1-f0b7-41d4-897a-484cbafdea07")
+	)
+	(fp_line
+		(start 22.86 -15.24)
+		(end 22.86 10.16)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "08a1b4b9-2a63-4b3d-a19b-d1affb124834")
+	)
+	(fp_line
+		(start 22.86 10.16)
+		(end -2.54 10.16)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "cde22ffa-b11e-4333-a1e6-8b67683904fe")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 10.16 -2.54 0)
+		(layer "F.Fab")
+		(uuid "d9e95d88-8eca-4809-b316-c93579f211e6")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 2.1 2.1)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "bcfa8d5f-67ef-460d-b452-fc9c422deaa5")
+	)
+	(pad "2" thru_hole circle
+		(at 0 -5.08)
+		(size 2.1 2.1)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f56d2c3c-fec8-4583-875f-93b65b3d66d7")
+	)
+	(pad "3" thru_hole circle
+		(at 0 -12.7)
+		(size 2.1 2.1)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f5781153-9407-4f2b-be58-20f3bf372906")
+	)
+	(pad "4" thru_hole circle
+		(at 20.32 -12.7)
+		(size 2.1 2.1)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "5e380601-b035-4090-b548-9585c1fe1031")
+	)
+	(pad "5" thru_hole circle
+		(at 20.32 -2.54)
+		(size 2.1 2.1)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "0e85adc6-3bfc-4ffa-8a8f-253d5ce07315")
+	)
+	(pad "6" thru_hole circle
+		(at 20.32 7.62)
+		(size 2.1 2.1)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "300e090b-3d8a-49de-becd-b6b4040d8441")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/Libraries/RECOM/REC30K-2412DZ/REC30K-2412DZ.stp"
+		(offset
+			(xyz 10.16 2.54 1.06)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 90 -0 -0)
+		)
+	)
+)

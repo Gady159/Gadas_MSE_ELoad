@@ -1,0 +1,8 @@
+../Core/Src/uart_stm32_slave.c:36:24:micros	4	static
+../Core/Src/uart_stm32_slave.c:44:16:calc_crc	24	static
+../Core/Src/uart_stm32_slave.c:55:6:UART_STM32_Slave_Init	24	static
+../Core/Src/uart_stm32_slave.c:120:6:Slave_Receive	32	static
+../Core/Src/uart_stm32_slave.c:157:6:Slave_Transmit_Prepare	40	static
+../Core/Src/uart_stm32_slave.c:182:6:HAL_UARTEx_RxEventCallback	24	static
+../Core/Src/uart_stm32_slave.c:222:6:UART_Slave_Transmit	8	static
+../Core/Src/uart_stm32_slave.c:239:15:UART_Get_Master_Data	24	static

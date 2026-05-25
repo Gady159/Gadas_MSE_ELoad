@@ -1,0 +1,2 @@
+../Core/Src/DAC8552.c:17:6:DAC8552_Init	24	static
+../Core/Src/DAC8552.c:38:6:DAC8552_Update_DMA	16	static

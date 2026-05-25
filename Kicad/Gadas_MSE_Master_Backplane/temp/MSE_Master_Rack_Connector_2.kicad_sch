@@ -1,0 +1,4209 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "1fb03310-2c9f-4875-82c4-49426f5de35f")
+	(paper "A4")
+	(lib_symbols
+		(symbol "AMT0450026DB0000G-short:AMT0450026DB0000G-short"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at -0.635 8.89 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "Screw-Terminal"
+				(at -7.62 6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "AMT0450026DB0000G-short:AMT0450026DB0000G-short"
+				(at 16.51 -94.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.mouser.com/catalog/specsheets/Amphenol_AMT0450026DB0000G.pdf?_gl=1*e09165*_gcl_aw*R0NMLjE3NzQ5NjAyOTUuQ2owS0NRanc0YTNPQmhDSEFSSXNBQ2hhcUpQOTlJVGlnZ1o4MmFSQkdGVHZEbTdHRldFY3VXYUJ3QlN1ZURDQ2ZsdGJiOUhHVjNPWlJJc2FBazU2RUFMd193Y0I.*_gcl_au*MjExNjk3MjY5NC4xNzY4NTA2NjE1LjYxMjcxNzEzNy4xNzc0OTU2OTM0LjE3NzQ5NjE5MDQ.*_ga*MTc5NjIzNDAwMS4xNzY4NTA2NjE1*_ga_15W4STQT4T*czE3NzQ5NTY4NjkkbzU0JGcxJHQxNzc0OTYyMjA4JGoxMyRsMCRoMA.."
+				(at 16.51 -194.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Description" "4 Pin Screw Terminal, Power Tap M5 Through Hole, Right Angle"
+				(at -0.635 10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Height" "11"
+				(at 16.51 -394.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Part Number" "523-AMT0450026DB000G"
+				(at 16.51 -494.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Price/Stock" "https://cz.mouser.com/ProductDetail/Amphenol-Anytek/AMT0450026DB0000G?qs=ST9lo4GX8V3iRKgRrQEIBA%3D%3D"
+				(at 16.51 -594.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Name" "Amphenol"
+				(at 16.51 -694.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Part_Number" "AMT0450026DB0000G"
+				(at 16.51 -794.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(symbol "AMT0450026DB0000G-short_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.651)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "AMT0450026DB0000G-short_1_1"
+				(rectangle
+					(start -3.81 3.81)
+					(end 3.81 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at -6.35 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -6.35 0 0)
+					(length 2.54)
+					(hide yes)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -6.35 0 0)
+					(length 2.54)
+					(hide yes)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -6.35 0 0)
+					(length 2.54)
+					(hide yes)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "AMT0450026DB0000G-short_1"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at -0.635 8.89 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "Screw-Terminal"
+				(at -7.62 6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "AMT0450026DB0000G-short:AMT0450026DB0000G-short"
+				(at 16.51 -94.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.mouser.com/catalog/specsheets/Amphenol_AMT0450026DB0000G.pdf?_gl=1*e09165*_gcl_aw*R0NMLjE3NzQ5NjAyOTUuQ2owS0NRanc0YTNPQmhDSEFSSXNBQ2hhcUpQOTlJVGlnZ1o4MmFSQkdGVHZEbTdHRldFY3VXYUJ3QlN1ZURDQ2ZsdGJiOUhHVjNPWlJJc2FBazU2RUFMd193Y0I.*_gcl_au*MjExNjk3MjY5NC4xNzY4NTA2NjE1LjYxMjcxNzEzNy4xNzc0OTU2OTM0LjE3NzQ5NjE5MDQ.*_ga*MTc5NjIzNDAwMS4xNzY4NTA2NjE1*_ga_15W4STQT4T*czE3NzQ5NTY4NjkkbzU0JGcxJHQxNzc0OTYyMjA4JGoxMyRsMCRoMA.."
+				(at 16.51 -194.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Description" "4 Pin Screw Terminal, Power Tap M5 Through Hole, Right Angle"
+				(at -0.635 10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Height" "11"
+				(at 16.51 -394.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Part Number" "523-AMT0450026DB000G"
+				(at 16.51 -494.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Price/Stock" "https://cz.mouser.com/ProductDetail/Amphenol-Anytek/AMT0450026DB0000G?qs=ST9lo4GX8V3iRKgRrQEIBA%3D%3D"
+				(at 16.51 -594.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Name" "Amphenol"
+				(at 16.51 -694.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Part_Number" "AMT0450026DB0000G"
+				(at 16.51 -794.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(symbol "AMT0450026DB0000G-short_1_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.651)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "AMT0450026DB0000G-short_1_1_1"
+				(rectangle
+					(start -3.81 3.81)
+					(end 3.81 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at -6.35 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -6.35 0 0)
+					(length 2.54)
+					(hide yes)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -6.35 0 0)
+					(length 2.54)
+					(hide yes)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -6.35 0 0)
+					(length 2.54)
+					(hide yes)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "AMT0450026DB0000G-short_2"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at -0.635 8.89 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "Screw-Terminal"
+				(at -7.62 6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "AMT0450026DB0000G-short:AMT0450026DB0000G-short"
+				(at 16.51 -94.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.mouser.com/catalog/specsheets/Amphenol_AMT0450026DB0000G.pdf?_gl=1*e09165*_gcl_aw*R0NMLjE3NzQ5NjAyOTUuQ2owS0NRanc0YTNPQmhDSEFSSXNBQ2hhcUpQOTlJVGlnZ1o4MmFSQkdGVHZEbTdHRldFY3VXYUJ3QlN1ZURDQ2ZsdGJiOUhHVjNPWlJJc2FBazU2RUFMd193Y0I.*_gcl_au*MjExNjk3MjY5NC4xNzY4NTA2NjE1LjYxMjcxNzEzNy4xNzc0OTU2OTM0LjE3NzQ5NjE5MDQ.*_ga*MTc5NjIzNDAwMS4xNzY4NTA2NjE1*_ga_15W4STQT4T*czE3NzQ5NTY4NjkkbzU0JGcxJHQxNzc0OTYyMjA4JGoxMyRsMCRoMA.."
+				(at 16.51 -194.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Description" "4 Pin Screw Terminal, Power Tap M5 Through Hole, Right Angle"
+				(at -0.635 10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Height" "11"
+				(at 16.51 -394.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Part Number" "523-AMT0450026DB000G"
+				(at 16.51 -494.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Price/Stock" "https://cz.mouser.com/ProductDetail/Amphenol-Anytek/AMT0450026DB0000G?qs=ST9lo4GX8V3iRKgRrQEIBA%3D%3D"
+				(at 16.51 -594.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Name" "Amphenol"
+				(at 16.51 -694.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Part_Number" "AMT0450026DB0000G"
+				(at 16.51 -794.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(symbol "AMT0450026DB0000G-short_2_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.651)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "AMT0450026DB0000G-short_2_1_1"
+				(rectangle
+					(start -3.81 3.81)
+					(end 3.81 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at -6.35 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -6.35 0 0)
+					(length 2.54)
+					(hide yes)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -6.35 0 0)
+					(length 2.54)
+					(hide yes)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -6.35 0 0)
+					(length 2.54)
+					(hide yes)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Diode:BAT54J"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "BAT54J"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Diode_SMD:D_SOD-323F"
+				(at 0 -4.445 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54J.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "30V 200mA Schottky diode, SOD-323F"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "diode Schottky"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "D*SOD?323F*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "BAT54J_0_1"
+				(polyline
+					(pts
+						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "BAT54J_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ET60S-D04-3-08-D04-L-V1-S:ET60S-D04-3-08-D04-X-V1-S"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 5.08 49.53 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "ET60S-D04-3-08-D04-X-V1-S"
+				(at -25.4 46.99 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "ET60S-D04-3-08-D04-L-V1-S:ET60S-D04-3-08-D04-L-V1-S"
+				(at 0 62.23 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MF" "Samtec"
+				(at 0 67.31 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "MAXIMUM_PACKAGE_HEIGHT" "14.38mm"
+				(at 0 64.77 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "Package" "None"
+				(at 0 76.2 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "Price" "None"
+				(at 0 81.915 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "Check_prices" "https://www.snapeda.com/parts/ET60S-D04-3-08-D04-L-V1-S/Samtec/view-part/?ref=eda"
+				(at 0 54.61 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "STANDARD" "Manufacturer recommendations"
+				(at 0 74.295 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "PARTREV" "F"
+				(at 0 80.01 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "SnapEDA_Link" "https://www.snapeda.com/parts/ET60S-D04-3-08-D04-L-V1-S/Samtec/view-part/?ref=snap"
+				(at 0 57.15 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "MP" "ET60S-D04-3-08-D04-L-V1-S"
+				(at 0 78.105 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "Description_1" "EXTreme Ten60Power 60 Amp Signal/Power Combo"
+				(at 0 59.69 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "Availability" "In Stock"
+				(at 0 69.85 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "MANUFACTURER" "Samtec"
+				(at 0 72.39 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(symbol "ET60S-D04-3-08-D04-X-V1-S_0_0"
+				(rectangle
+					(start -7.62 45.72)
+					(end 7.62 -45.72)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "ET60S-D04-3-08-D04-X-V1-S_1_0"
+				(pin power_in line
+					(at -12.7 43.18 0)
+					(length 5.08)
+					(name "P01"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "P01"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -12.7 40.64 0)
+					(length 5.08)
+					(name "P02"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "P02"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -12.7 38.1 0)
+					(length 5.08)
+					(name "P03"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "P03"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -12.7 35.56 0)
+					(length 5.08)
+					(name "P04"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "P04"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 29.21 0)
+					(length 5.08)
+					(name "A1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "01"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 26.67 0)
+					(length 5.08)
+					(name "A2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "02"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 24.13 0)
+					(length 5.08)
+					(name "A3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "03"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 21.59 0)
+					(length 5.08)
+					(name "A4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "04"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 19.05 0)
+					(length 5.08)
+					(name "A5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "05"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 16.51 0)
+					(length 5.08)
+					(name "A6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "06"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 13.97 0)
+					(length 5.08)
+					(name "A7"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "07"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 11.43 0)
+					(length 5.08)
+					(name "A8"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "08"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 8.89 0)
+					(length 5.08)
+					(name "B1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "09"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 6.35 0)
+					(length 5.08)
+					(name "B2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 3.81 0)
+					(length 5.08)
+					(name "B3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 1.27 0)
+					(length 5.08)
+					(name "B4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 -1.27 0)
+					(length 5.08)
+					(name "B5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 -3.81 0)
+					(length 5.08)
+					(name "B8"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 -6.35 0)
+					(length 5.08)
+					(name "B7"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 -8.89 0)
+					(length 5.08)
+					(name "B6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 -11.43 0)
+					(length 5.08)
+					(name "C1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 -13.97 0)
+					(length 5.08)
+					(name "C2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 -16.51 0)
+					(length 5.08)
+					(name "C3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 -19.05 0)
+					(length 5.08)
+					(name "C4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 -21.59 0)
+					(length 5.08)
+					(name "C5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 -24.13 0)
+					(length 5.08)
+					(name "C6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 -26.67 0)
+					(length 5.08)
+					(name "C7"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 -29.21 0)
+					(length 5.08)
+					(name "C8"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -12.7 -35.56 0)
+					(length 5.08)
+					(name "P05"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "P05"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -12.7 -38.1 0)
+					(length 5.08)
+					(name "P06"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "P06"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -12.7 -40.64 0)
+					(length 5.08)
+					(name "P07"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "P07"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -12.7 -43.18 0)
+					(length 5.08)
+					(name "P08"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "P08"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+3.3V"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "+3.3V"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "+3.3V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3.3V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:-5V"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "-5V"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"-5V\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "-5V_0_0"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "-5V_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy 0.762 1.27) (xy 0 2.54) (xy -0.762 1.27) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GNDA"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "GNDA"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "GNDA_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GNDA_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "RACK CONNECTOR"
+		(exclude_from_sim no)
+		(at 231.775 173.99 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "a1876919-f6fa-438f-bb0a-af7fdce5eee4")
+	)
+	(junction
+		(at 118.11 119.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1425eec0-7433-477f-9fad-94fa0ec9914f")
+	)
+	(junction
+		(at 139.7 124.46)
+		(diameter 0)
+		(color 194 0 194 1)
+		(uuid "26e18caf-3ef8-4252-a96d-bcf717d2e709")
+	)
+	(junction
+		(at 113.03 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2bbfb5e0-2d4a-428a-bbfb-dace2923956c")
+	)
+	(junction
+		(at 107.95 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2f5dd17c-fb42-45bd-96aa-a385fa2d61e6")
+	)
+	(junction
+		(at 134.62 54.61)
+		(diameter 1.27)
+		(color 0 0 0 1)
+		(uuid "3e2da927-4180-47ad-921d-07ee58d75fa8")
+	)
+	(junction
+		(at 134.62 135.89)
+		(diameter 1.27)
+		(color 255 0 0 1)
+		(uuid "4409e77f-2f69-4860-b7f1-79a2ee4a5c65")
+	)
+	(junction
+		(at 139.7 91.44)
+		(diameter 0)
+		(color 0 0 255 1)
+		(uuid "4be1ebd8-b574-47c3-a4ff-897915cf5a94")
+	)
+	(junction
+		(at 134.62 57.15)
+		(diameter 1.27)
+		(color 0 0 0 1)
+		(uuid "4fdeb710-7363-40ba-af6c-dd4e0ce8cc55")
+	)
+	(junction
+		(at 134.62 138.43)
+		(diameter 1.27)
+		(color 255 0 0 1)
+		(uuid "50b3098a-61e6-498c-8865-b3058f770bf2")
+	)
+	(junction
+		(at 139.7 71.12)
+		(diameter 0)
+		(color 0 0 255 1)
+		(uuid "5d647276-25a4-484b-84c4-7e23593e1b22")
+	)
+	(junction
+		(at 38.1 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "967a6e16-ec93-4178-a0a8-a735d4e99568")
+	)
+	(junction
+		(at 134.62 140.97)
+		(diameter 1.27)
+		(color 255 0 0 1)
+		(uuid "a0860941-3baa-4348-ad36-d4a16a00dc2f")
+	)
+	(junction
+		(at 134.62 59.69)
+		(diameter 1.27)
+		(color 0 0 0 1)
+		(uuid "b2d82f69-e8c3-461b-91a3-0330afd1fdff")
+	)
+	(junction
+		(at 139.7 111.76)
+		(diameter 0)
+		(color 194 0 194 1)
+		(uuid "b779008b-8225-40b4-bed0-56b67e1a9817")
+	)
+	(junction
+		(at 118.11 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b7a08890-5a8a-4012-913f-4c6d31058681")
+	)
+	(junction
+		(at 107.95 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e3b3eabd-59dd-4b5a-abd0-cac8b971064f")
+	)
+	(junction
+		(at 113.03 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e9be3129-bf04-4fcc-ba97-9294a971225a")
+	)
+	(junction
+		(at 118.11 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f472b43d-9986-4f67-9f4a-82038358bd15")
+	)
+	(bus_entry
+		(at 38.1 96.52)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f229f21-32d5-4e55-a44a-eba7931ca18a")
+	)
+	(bus_entry
+		(at 38.1 101.6)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9110e16d-6a59-4931-b3a6-0d3e58f1c71f")
+	)
+	(bus_entry
+		(at 38.1 99.06)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a3fe917-3ecc-4f1e-b9b5-69a8953267a4")
+	)
+	(bus_entry
+		(at 38.1 93.98)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c887185b-bdd6-4cfa-950b-73f19e0d10bb")
+	)
+	(wire
+		(pts
+			(xy 107.95 101.6) (xy 107.95 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "026cd7b6-db47-48e7-918a-6eb3427baab7")
+	)
+	(wire
+		(pts
+			(xy 127 71.12) (xy 129.54 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 255 1)
+		)
+		(uuid "041f34a7-72aa-4147-a271-31d1fdfacf1d")
+	)
+	(wire
+		(pts
+			(xy 119.38 59.69) (xy 119.38 50.8)
+		)
+		(stroke
+			(width 0.508)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "092900d5-4213-4af9-8688-b237d00a7c23")
+	)
+	(wire
+		(pts
+			(xy 139.7 73.66) (xy 139.7 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 255 1)
+		)
+		(uuid "0d827ba3-3517-4622-8249-dcc439e76bff")
+	)
+	(bus
+		(pts
+			(xy 38.1 91.44) (xy 38.1 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 153 0 1)
+		)
+		(uuid "11b8d95f-f5f0-46e3-866c-638299666dc8")
+	)
+	(wire
+		(pts
+			(xy 137.16 71.12) (xy 139.7 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 255 1)
+		)
+		(uuid "12d23834-a0d0-474c-8f07-ef274f9800a7")
+	)
+	(bus
+		(pts
+			(xy 38.1 93.98) (xy 38.1 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 153 0 1)
+		)
+		(uuid "1486462f-d9c9-449c-9e55-6a734e436c5f")
+	)
+	(wire
+		(pts
+			(xy 137.16 96.52) (xy 142.24 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "14d62cde-6647-42ed-b19e-70895e8cffc4")
+	)
+	(wire
+		(pts
+			(xy 134.62 135.89) (xy 142.24 135.89)
+		)
+		(stroke
+			(width 0.508)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "16b64df8-cd82-415f-817a-5ec30604c31f")
+	)
+	(wire
+		(pts
+			(xy 118.11 81.28) (xy 118.11 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1915d3a3-80b1-4311-9e83-f856b9cda22b")
+	)
+	(wire
+		(pts
+			(xy 107.95 127) (xy 142.24 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "195bd9d2-a828-4664-90a8-cc08c2bc949e")
+	)
+	(wire
+		(pts
+			(xy 113.03 88.9) (xy 142.24 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a1ad812-00e6-41f8-93c6-f9f86865f4c9")
+	)
+	(wire
+		(pts
+			(xy 134.62 140.97) (xy 127 140.97)
+		)
+		(stroke
+			(width 0.508)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "1d035fc0-8040-42e5-b786-efb95941eb5f")
+	)
+	(wire
+		(pts
+			(xy 113.03 88.9) (xy 113.03 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "215a8811-cd9d-4481-8fe9-50a40f0a1576")
+	)
+	(wire
+		(pts
+			(xy 40.64 101.6) (xy 53.34 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a5e319f-6415-4950-8df9-aaa0b6e1381c")
+	)
+	(wire
+		(pts
+			(xy 128.27 104.14) (xy 142.24 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "30107e68-2743-4492-9660-f93a6a6cd7a5")
+	)
+	(wire
+		(pts
+			(xy 113.03 68.58) (xy 113.03 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35e364f5-8dd7-4edd-9e0b-b1029e9bdaf9")
+	)
+	(wire
+		(pts
+			(xy 142.24 78.74) (xy 118.11 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3775b4f8-b9f7-4c75-8ae2-6ae528de4cb7")
+	)
+	(wire
+		(pts
+			(xy 142.24 68.58) (xy 113.03 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38c47516-cc49-43b6-ba6f-5ab5882c7e56")
+	)
+	(wire
+		(pts
+			(xy 40.64 99.06) (xy 53.34 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d730dd1-5e69-471a-81b2-7d6ea08a9137")
+	)
+	(wire
+		(pts
+			(xy 137.16 111.76) (xy 139.7 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "3f5a25fe-d28d-481e-bca9-3c297f858a0d")
+	)
+	(wire
+		(pts
+			(xy 127 62.23) (xy 142.24 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "4080fcc2-244c-4258-97d1-3c390575b073")
+	)
+	(wire
+		(pts
+			(xy 134.62 54.61) (xy 127 54.61)
+		)
+		(stroke
+			(width 0.508)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "40bafac0-c353-44c7-85f7-424e4151a9ae")
+	)
+	(wire
+		(pts
+			(xy 134.62 135.89) (xy 134.62 138.43)
+		)
+		(stroke
+			(width 0.508)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "423ab180-5767-4ef4-b4f7-b42325bbd274")
+	)
+	(wire
+		(pts
+			(xy 139.7 121.92) (xy 142.24 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "49609285-a566-49c3-b4f2-36b960351d5e")
+	)
+	(wire
+		(pts
+			(xy 134.62 135.89) (xy 119.38 135.89)
+		)
+		(stroke
+			(width 0.508)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "59599719-2dba-4e3b-b627-22e410c3e845")
+	)
+	(wire
+		(pts
+			(xy 139.7 124.46) (xy 139.7 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "5aedce6d-ec3b-436f-a429-0b387bd75194")
+	)
+	(wire
+		(pts
+			(xy 139.7 71.12) (xy 142.24 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 255 1)
+		)
+		(uuid "5b4e45ad-0484-408a-a2a4-f9a3fe161b3b")
+	)
+	(wire
+		(pts
+			(xy 119.38 135.89) (xy 119.38 144.78)
+		)
+		(stroke
+			(width 0.508)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "5f47fa3a-89db-41f2-9322-854d9bd99d3f")
+	)
+	(wire
+		(pts
+			(xy 137.16 116.84) (xy 142.24 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "6c411e1e-6695-4386-a206-75af86f9c147")
+	)
+	(wire
+		(pts
+			(xy 113.03 109.22) (xy 142.24 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ecd94c6-8eed-4162-9960-7a7a966d6344")
+	)
+	(wire
+		(pts
+			(xy 134.62 57.15) (xy 142.24 57.15)
+		)
+		(stroke
+			(width 0.508)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "73906f29-8615-4933-9141-f4eddf109a84")
+	)
+	(wire
+		(pts
+			(xy 127 54.61) (xy 127 50.8)
+		)
+		(stroke
+			(width 0.508)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "75e94a4c-1c40-4918-8198-3ffa6f14bc33")
+	)
+	(wire
+		(pts
+			(xy 142.24 114.3) (xy 139.7 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "8876d969-b1d2-4c98-9158-5aa73b2da1e3")
+	)
+	(wire
+		(pts
+			(xy 118.11 81.28) (xy 142.24 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88984e93-e3b9-4939-b640-93e34fdd991c")
+	)
+	(wire
+		(pts
+			(xy 134.62 59.69) (xy 134.62 57.15)
+		)
+		(stroke
+			(width 0.508)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "8c499964-d85f-4ede-8d8a-5f6bbb5b3abf")
+	)
+	(wire
+		(pts
+			(xy 128.27 83.82) (xy 142.24 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "8d697885-c7ab-4fe4-94c2-6781ab05359e")
+	)
+	(wire
+		(pts
+			(xy 128.27 106.68) (xy 142.24 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "93ae3090-2011-4f57-8672-6150fbef5cd0")
+	)
+	(wire
+		(pts
+			(xy 134.62 57.15) (xy 134.62 54.61)
+		)
+		(stroke
+			(width 0.508)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "96bf93b9-b811-4873-bd41-8841130fb52b")
+	)
+	(wire
+		(pts
+			(xy 127 140.97) (xy 127 144.78)
+		)
+		(stroke
+			(width 0.508)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "96d44dcf-317e-49cf-bc85-ee6a97991a36")
+	)
+	(bus
+		(pts
+			(xy 38.1 91.44) (xy 91.44 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 153 0 1)
+		)
+		(uuid "9808798d-f467-4a6b-a9e4-d0ea8012f52b")
+	)
+	(wire
+		(pts
+			(xy 142.24 124.46) (xy 139.7 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "a030cdd0-e9b2-4ef2-8805-92d033b3cf8a")
+	)
+	(wire
+		(pts
+			(xy 40.64 96.52) (xy 53.34 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a132ac7b-b5b3-410c-8c56-214e3ba54de6")
+	)
+	(wire
+		(pts
+			(xy 134.62 59.69) (xy 119.38 59.69)
+		)
+		(stroke
+			(width 0.508)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "a9d4271b-9b77-4791-9239-dd9f81074de3")
+	)
+	(bus
+		(pts
+			(xy 38.1 99.06) (xy 38.1 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 153 0 1)
+		)
+		(uuid "ac56bd59-8d29-4284-a2ef-02e61d09081a")
+	)
+	(wire
+		(pts
+			(xy 134.62 140.97) (xy 142.24 140.97)
+		)
+		(stroke
+			(width 0.508)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "ae080868-2071-4116-8ed5-03731cc8d7a7")
+	)
+	(wire
+		(pts
+			(xy 139.7 114.3) (xy 139.7 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "aee45d1a-ec39-4cbc-8e75-d011afc3a55b")
+	)
+	(wire
+		(pts
+			(xy 118.11 119.38) (xy 142.24 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b32c0634-d189-4ec9-9164-dbe22534ecfb")
+	)
+	(wire
+		(pts
+			(xy 134.62 138.43) (xy 142.24 138.43)
+		)
+		(stroke
+			(width 0.508)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "b3fb934e-effc-43bc-9ddc-ce6353f04c79")
+	)
+	(wire
+		(pts
+			(xy 40.64 104.14) (xy 53.34 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9522885-8b74-4fa9-ae40-e87f943d2923")
+	)
+	(wire
+		(pts
+			(xy 127 133.35) (xy 142.24 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "bbec45a9-3f49-437a-9067-d52dd90c2eb8")
+	)
+	(wire
+		(pts
+			(xy 107.95 86.36) (xy 142.24 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf8eb62a-420d-4e57-9d59-c0accd304f2c")
+	)
+	(wire
+		(pts
+			(xy 134.62 59.69) (xy 142.24 59.69)
+		)
+		(stroke
+			(width 0.508)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "c05fe972-c67f-4fae-b8c5-74d9b1e2872e")
+	)
+	(wire
+		(pts
+			(xy 139.7 91.44) (xy 142.24 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 255 1)
+		)
+		(uuid "c8968b04-b7a4-4627-9511-76657dd09cc8")
+	)
+	(wire
+		(pts
+			(xy 139.7 93.98) (xy 139.7 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 255 1)
+		)
+		(uuid "c9900590-8c13-45a2-854b-f2ccddb0fe89")
+	)
+	(wire
+		(pts
+			(xy 107.95 86.36) (xy 107.95 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cade3082-1781-40f8-9eca-3d69c7172baa")
+	)
+	(wire
+		(pts
+			(xy 134.62 54.61) (xy 142.24 54.61)
+		)
+		(stroke
+			(width 0.508)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "cbff5226-693f-408b-8b53-d93051932a6a")
+	)
+	(wire
+		(pts
+			(xy 107.95 66.04) (xy 107.95 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf727062-7989-4b1c-aead-eb0ee9b1984a")
+	)
+	(bus
+		(pts
+			(xy 36.83 91.44) (xy 38.1 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 153 0 1)
+		)
+		(uuid "cf7f761b-8fad-429b-a81d-c3244878c66d")
+	)
+	(wire
+		(pts
+			(xy 118.11 78.74) (xy 118.11 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1a0b624-acb7-4bf3-8412-06e24ddd5aa9")
+	)
+	(wire
+		(pts
+			(xy 134.62 138.43) (xy 134.62 140.97)
+		)
+		(stroke
+			(width 0.508)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "d2b74ab1-6138-4087-ae3c-0b8d466b9d60")
+	)
+	(wire
+		(pts
+			(xy 113.03 110.49) (xy 113.03 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d400d2f2-e307-43ce-b7bf-eb382829d83e")
+	)
+	(wire
+		(pts
+			(xy 118.11 119.38) (xy 118.11 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d972d6fa-b67e-4d49-9e73-a5c40595c7a8")
+	)
+	(bus
+		(pts
+			(xy 38.1 96.52) (xy 38.1 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 153 0 1)
+		)
+		(uuid "da73e5b6-9595-4799-828e-a5ae21a2c6ba")
+	)
+	(wire
+		(pts
+			(xy 107.95 101.6) (xy 142.24 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8f25c6c-af3f-4623-a739-3e387edf4524")
+	)
+	(wire
+		(pts
+			(xy 128.27 124.46) (xy 139.7 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "e94a2125-28b0-40f7-86a6-ca2baf0d5b85")
+	)
+	(wire
+		(pts
+			(xy 118.11 99.06) (xy 118.11 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eeffca30-9b6a-4ad9-9d17-cd8253d1319a")
+	)
+	(wire
+		(pts
+			(xy 142.24 93.98) (xy 139.7 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 255 1)
+		)
+		(uuid "f07447f8-76bf-4a83-8e6e-e98c2211a7c5")
+	)
+	(wire
+		(pts
+			(xy 137.16 76.2) (xy 142.24 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "f3c02413-69b8-4b49-a634-4564e1c9a077")
+	)
+	(wire
+		(pts
+			(xy 142.24 99.06) (xy 118.11 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f50aacc0-289a-4d02-9c9c-cd3d5459c99e")
+	)
+	(wire
+		(pts
+			(xy 139.7 111.76) (xy 142.24 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "f729569d-e8f6-4c2f-a737-d59b09b794d5")
+	)
+	(wire
+		(pts
+			(xy 137.16 91.44) (xy 139.7 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 255 1)
+		)
+		(uuid "f85740ab-a3ac-433f-b738-db140a7b1e40")
+	)
+	(wire
+		(pts
+			(xy 142.24 73.66) (xy 139.7 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 255 1)
+		)
+		(uuid "f8f686ef-2292-41c4-9b6f-c037b2ef6c81")
+	)
+	(label "HW_LOCK_2"
+		(at 128.27 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0dc9db2a-310c-494c-bd2b-2d9dfa0a8654")
+	)
+	(label "SLAVE_INS2"
+		(at 53.34 96.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1c0462db-7bb9-42a5-8f0c-8038e173a79a")
+	)
+	(label "SLAVE_EN_2"
+		(at 128.27 124.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "49245273-697c-4277-8314-02bf4b32a8a8")
+	)
+	(label "SLAVE_INS2"
+		(at 128.27 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "73eb730a-58e6-4924-9222-42d3614db7a3")
+	)
+	(label "SLAVE_RST2"
+		(at 53.34 99.06 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b390cc3e-f706-426e-bbca-3e0417ea0d19")
+	)
+	(label "{SLAVE_INS2 HW_LOCK2 SLAVE_RST2 SLAVE_EN2}"
+		(at 39.37 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c6f6e0c6-8dca-4467-a2a4-a806eb1c771b")
+	)
+	(label "HW_LOCK_2"
+		(at 53.34 101.6 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c7148014-c32c-4f44-9a78-58bb03bd40ee")
+	)
+	(label "SLAVE_RST2"
+		(at 128.27 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d25e83b5-443e-4dcf-a50b-4a3ab135348e")
+	)
+	(label "SLAVE_EN_2"
+		(at 53.34 104.14 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f3e0d829-6d4c-4830-99ea-fd3c2b84df36")
+	)
+	(global_label "U+"
+		(shape input)
+		(at 127 133.35 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+			(justify right)
+		)
+		(uuid "148a8082-928a-498a-ad9d-57bc81020967")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 121.1119 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "U-"
+		(shape input)
+		(at 127 62.23 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify right)
+		)
+		(uuid "e401044a-707a-41d9-b372-a84f916f5278")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 121.1119 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(hierarchical_label "RACK_POS2"
+		(shape input)
+		(at 137.16 116.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 194 0 194 1)
+			)
+			(justify right)
+		)
+		(uuid "199b32a0-7ee0-4b5e-b784-5a834ff2bb12")
+	)
+	(hierarchical_label "USART1_RX"
+		(shape input)
+		(at 137.16 91.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 255 1)
+			)
+			(justify right)
+		)
+		(uuid "3555c1e9-e480-4bc8-bdb5-810fda4bcf5f")
+	)
+	(hierarchical_label "USART1_TX"
+		(shape output)
+		(at 127 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 255 1)
+			)
+			(justify right)
+		)
+		(uuid "3d1974f3-208f-4f6a-a56e-8993c81a0fea")
+	)
+	(hierarchical_label "USART1_TX_EN"
+		(shape output)
+		(at 137.16 111.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 194 0 194 1)
+			)
+			(justify right)
+		)
+		(uuid "44afb888-aea3-41e6-a38c-106e839ad2e8")
+	)
+	(hierarchical_label "RACK_POS1"
+		(shape input)
+		(at 137.16 96.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 194 0 194 1)
+			)
+			(justify right)
+		)
+		(uuid "683670fe-00b0-484d-8831-68f015d04e97")
+	)
+	(hierarchical_label "RACK_POS0"
+		(shape input)
+		(at 137.16 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 194 0 194 1)
+			)
+			(justify right)
+		)
+		(uuid "8db4325b-a1ec-4db7-99b3-db90dac3c37a")
+	)
+	(hierarchical_label "SLAVE_BUS2"
+		(shape input)
+		(at 36.83 91.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 153 0 1)
+			)
+			(justify right)
+		)
+		(uuid "bbecc610-d475-4dbf-84c9-ce2326bf7fd0")
+	)
+	(symbol
+		(lib_name "AMT0450026DB0000G-short_2")
+		(lib_id "AMT0450026DB0000G-short:AMT0450026DB0000G-short")
+		(at 119.38 44.45 270)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4b117e04-b62c-4d8c-b685-2bd105668285")
+		(property "Reference" "J6"
+			(at 113.03 43.18 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Screw-Terminal"
+			(at 107.315 45.72 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "AMT0450026DB0000G-short:AMT0450026DB0000G-short"
+			(at 24.46 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/Amphenol_AMT0450026DB0000G.pdf?_gl=1*e09165*_gcl_aw*R0NMLjE3NzQ5NjAyOTUuQ2owS0NRanc0YTNPQmhDSEFSSXNBQ2hhcUpQOTlJVGlnZ1o4MmFSQkdGVHZEbTdHRldFY3VXYUJ3QlN1ZURDQ2ZsdGJiOUhHVjNPWlJJc2FBazU2RUFMd193Y0I.*_gcl_au*MjExNjk3MjY5NC4xNzY4NTA2NjE1LjYxMjcxNzEzNy4xNzc0OTU2OTM0LjE3NzQ5NjE5MDQ.*_ga*MTc5NjIzNDAwMS4xNzY4NTA2NjE1*_ga_15W4STQT4T*czE3NzQ5NTY4NjkkbzU0JGcxJHQxNzc0OTYyMjA4JGoxMyRsMCRoMA.."
+			(at -75.54 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "4 Pin Screw Terminal, Power Tap M5 Through Hole, Right Angle"
+			(at 129.54 45.085 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "11"
+			(at -275.54 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "523-AMT0450026DB000G"
+			(at -375.54 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://cz.mouser.com/ProductDetail/Amphenol-Anytek/AMT0450026DB0000G?qs=ST9lo4GX8V3iRKgRrQEIBA%3D%3D"
+			(at -475.54 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Amphenol"
+			(at -575.54 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "AMT0450026DB0000G"
+			(at -675.54 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "4"
+			(uuid "c9909589-bd34-4e95-871f-019b0d565746")
+		)
+		(pin "1"
+			(uuid "05640cde-b40e-4df8-8cf8-64f48eb13a55")
+		)
+		(pin "2"
+			(uuid "399420fd-e684-4224-850f-a907519625c7")
+		)
+		(pin "3"
+			(uuid "b84f53b4-7e09-4fe1-8bd3-6e33098b6847")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Module"
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/11fc104d-b92f-4c9f-a285-aeb7e2a3c905"
+					(reference "J11")
+					(unit 1)
+				)
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/b3248a77-3448-4e31-a5c5-adf7d51c2f98"
+					(reference "J16")
+					(unit 1)
+				)
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/d00a1a64-322f-4547-b912-af7a00c5c56d"
+					(reference "J21")
+					(unit 1)
+				)
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/f1b0eb69-7db4-4edc-a7f8-643a13c12e4e"
+					(reference "J6")
+					(unit 1)
+				)
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/ffe5855f-c481-4c9b-acca-01aaa1fbaeaa"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:-5V")
+		(at 113.03 110.49 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5cc2a0c4-2546-4be9-957e-a4b5c7146c73")
+		(property "Reference" "#PWR011"
+			(at 113.03 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "iso_-15V"
+			(at 113.03 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 113.03 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 113.03 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"-5V\""
+			(at 113.03 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6a4bab7b-135d-44eb-9f7d-d4c725892ae8")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Module"
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/11fc104d-b92f-4c9f-a285-aeb7e2a3c905"
+					(reference "#PWR014")
+					(unit 1)
+				)
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/b3248a77-3448-4e31-a5c5-adf7d51c2f98"
+					(reference "#PWR017")
+					(unit 1)
+				)
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/d00a1a64-322f-4547-b912-af7a00c5c56d"
+					(reference "#PWR020")
+					(unit 1)
+				)
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/f1b0eb69-7db4-4edc-a7f8-643a13c12e4e"
+					(reference "#PWR011")
+					(unit 1)
+				)
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/ffe5855f-c481-4c9b-acca-01aaa1fbaeaa"
+					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 107.95 66.04 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "894ae6ba-de2f-4a7e-a196-aa5106677549")
+		(property "Reference" "#PWR010"
+			(at 107.95 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "iso_+15V"
+			(at 107.95 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 107.95 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 107.95 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 107.95 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "386eeec7-7add-48f0-9e4b-69c346bc2c62")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Module"
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/11fc104d-b92f-4c9f-a285-aeb7e2a3c905"
+					(reference "#PWR013")
+					(unit 1)
+				)
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/b3248a77-3448-4e31-a5c5-adf7d51c2f98"
+					(reference "#PWR016")
+					(unit 1)
+				)
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/d00a1a64-322f-4547-b912-af7a00c5c56d"
+					(reference "#PWR019")
+					(unit 1)
+				)
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/f1b0eb69-7db4-4edc-a7f8-643a13c12e4e"
+					(reference "#PWR010")
+					(unit 1)
+				)
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/ffe5855f-c481-4c9b-acca-01aaa1fbaeaa"
+					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "AMT0450026DB0000G-short:AMT0450026DB0000G-short")
+		(at 127 151.13 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8ee5e585-bc22-47b1-b726-9bb6e47940c2")
+		(property "Reference" "J9"
+			(at 133.35 149.86 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Screw-Terminal"
+			(at 139.065 152.4 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "AMT0450026DB0000G-short:AMT0450026DB0000G-short"
+			(at 221.92 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/Amphenol_AMT0450026DB0000G.pdf?_gl=1*e09165*_gcl_aw*R0NMLjE3NzQ5NjAyOTUuQ2owS0NRanc0YTNPQmhDSEFSSXNBQ2hhcUpQOTlJVGlnZ1o4MmFSQkdGVHZEbTdHRldFY3VXYUJ3QlN1ZURDQ2ZsdGJiOUhHVjNPWlJJc2FBazU2RUFMd193Y0I.*_gcl_au*MjExNjk3MjY5NC4xNzY4NTA2NjE1LjYxMjcxNzEzNy4xNzc0OTU2OTM0LjE3NzQ5NjE5MDQ.*_ga*MTc5NjIzNDAwMS4xNzY4NTA2NjE1*_ga_15W4STQT4T*czE3NzQ5NTY4NjkkbzU0JGcxJHQxNzc0OTYyMjA4JGoxMyRsMCRoMA.."
+			(at 321.92 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "4 Pin Screw Terminal, Power Tap M5 Through Hole, Right Angle"
+			(at 116.84 150.495 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "11"
+			(at 521.92 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "523-AMT0450026DB000G"
+			(at 621.92 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://cz.mouser.com/ProductDetail/Amphenol-Anytek/AMT0450026DB0000G?qs=ST9lo4GX8V3iRKgRrQEIBA%3D%3D"
+			(at 721.92 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Amphenol"
+			(at 821.92 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "AMT0450026DB0000G"
+			(at 921.92 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "4"
+			(uuid "950d32a2-1e53-4d5e-9c4c-2094129e42fa")
+		)
+		(pin "1"
+			(uuid "5d2f3a6b-d228-42e7-9c36-1ed96b7769e2")
+		)
+		(pin "2"
+			(uuid "ab5d4c31-de6d-44ae-bbb2-2b631311d422")
+		)
+		(pin "3"
+			(uuid "4ef04f4a-53cf-4754-a6f8-0d56aaabd8cf")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Module"
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/11fc104d-b92f-4c9f-a285-aeb7e2a3c905"
+					(reference "J14")
+					(unit 1)
+				)
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/b3248a77-3448-4e31-a5c5-adf7d51c2f98"
+					(reference "J19")
+					(unit 1)
+				)
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/d00a1a64-322f-4547-b912-af7a00c5c56d"
+					(reference "J24")
+					(unit 1)
+				)
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/f1b0eb69-7db4-4edc-a7f8-643a13c12e4e"
+					(reference "J9")
+					(unit 1)
+				)
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/ffe5855f-c481-4c9b-acca-01aaa1fbaeaa"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "AMT0450026DB0000G-short_1")
+		(lib_id "AMT0450026DB0000G-short:AMT0450026DB0000G-short")
+		(at 127 44.45 270)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b33a27a5-b11e-44c2-88ff-be8fa7230d48")
+		(property "Reference" "J8"
+			(at 133.35 43.18 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Screw-Terminal"
+			(at 139.065 45.72 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "AMT0450026DB0000G-short:AMT0450026DB0000G-short"
+			(at 32.08 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/Amphenol_AMT0450026DB0000G.pdf?_gl=1*e09165*_gcl_aw*R0NMLjE3NzQ5NjAyOTUuQ2owS0NRanc0YTNPQmhDSEFSSXNBQ2hhcUpQOTlJVGlnZ1o4MmFSQkdGVHZEbTdHRldFY3VXYUJ3QlN1ZURDQ2ZsdGJiOUhHVjNPWlJJc2FBazU2RUFMd193Y0I.*_gcl_au*MjExNjk3MjY5NC4xNzY4NTA2NjE1LjYxMjcxNzEzNy4xNzc0OTU2OTM0LjE3NzQ5NjE5MDQ.*_ga*MTc5NjIzNDAwMS4xNzY4NTA2NjE1*_ga_15W4STQT4T*czE3NzQ5NTY4NjkkbzU0JGcxJHQxNzc0OTYyMjA4JGoxMyRsMCRoMA.."
+			(at -67.92 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "4 Pin Screw Terminal, Power Tap M5 Through Hole, Right Angle"
+			(at 137.16 45.085 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "11"
+			(at -267.92 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "523-AMT0450026DB000G"
+			(at -367.92 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://cz.mouser.com/ProductDetail/Amphenol-Anytek/AMT0450026DB0000G?qs=ST9lo4GX8V3iRKgRrQEIBA%3D%3D"
+			(at -467.92 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Amphenol"
+			(at -567.92 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "AMT0450026DB0000G"
+			(at -667.92 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "4"
+			(uuid "1f429f33-55e3-428d-816b-27af99630cf7")
+		)
+		(pin "1"
+			(uuid "0d14b293-f7ee-4f59-960e-b65c947ddc07")
+		)
+		(pin "2"
+			(uuid "c5ce62db-2a3f-4f8a-8d03-b6841824d9c5")
+		)
+		(pin "3"
+			(uuid "f5e918a8-f436-49e7-8ccc-9f713e1e82e9")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Module"
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/11fc104d-b92f-4c9f-a285-aeb7e2a3c905"
+					(reference "J13")
+					(unit 1)
+				)
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/b3248a77-3448-4e31-a5c5-adf7d51c2f98"
+					(reference "J18")
+					(unit 1)
+				)
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/d00a1a64-322f-4547-b912-af7a00c5c56d"
+					(reference "J23")
+					(unit 1)
+				)
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/f1b0eb69-7db4-4edc-a7f8-643a13c12e4e"
+					(reference "J8")
+					(unit 1)
+				)
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/ffe5855f-c481-4c9b-acca-01aaa1fbaeaa"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 118.11 120.65 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d49b3e20-e885-4dcd-a68e-cec11edcd33f")
+		(property "Reference" "#PWR012"
+			(at 118.11 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "iso_GND"
+			(at 118.11 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 118.11 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 118.11 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 118.11 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "53e4f8a5-aea4-451b-82a6-fb2f38acda6d")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Module"
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/11fc104d-b92f-4c9f-a285-aeb7e2a3c905"
+					(reference "#PWR015")
+					(unit 1)
+				)
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/b3248a77-3448-4e31-a5c5-adf7d51c2f98"
+					(reference "#PWR018")
+					(unit 1)
+				)
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/d00a1a64-322f-4547-b912-af7a00c5c56d"
+					(reference "#PWR021")
+					(unit 1)
+				)
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/f1b0eb69-7db4-4edc-a7f8-643a13c12e4e"
+					(reference "#PWR012")
+					(unit 1)
+				)
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/ffe5855f-c481-4c9b-acca-01aaa1fbaeaa"
+					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "AMT0450026DB0000G-short:AMT0450026DB0000G-short")
+		(at 119.38 151.13 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d9b9d732-2a22-4762-b78f-228a3e4aa611")
+		(property "Reference" "J7"
+			(at 113.03 149.86 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Screw-Terminal"
+			(at 107.315 152.4 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "AMT0450026DB0000G-short:AMT0450026DB0000G-short"
+			(at 24.46 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/Amphenol_AMT0450026DB0000G.pdf?_gl=1*e09165*_gcl_aw*R0NMLjE3NzQ5NjAyOTUuQ2owS0NRanc0YTNPQmhDSEFSSXNBQ2hhcUpQOTlJVGlnZ1o4MmFSQkdGVHZEbTdHRldFY3VXYUJ3QlN1ZURDQ2ZsdGJiOUhHVjNPWlJJc2FBazU2RUFMd193Y0I.*_gcl_au*MjExNjk3MjY5NC4xNzY4NTA2NjE1LjYxMjcxNzEzNy4xNzc0OTU2OTM0LjE3NzQ5NjE5MDQ.*_ga*MTc5NjIzNDAwMS4xNzY4NTA2NjE1*_ga_15W4STQT4T*czE3NzQ5NTY4NjkkbzU0JGcxJHQxNzc0OTYyMjA4JGoxMyRsMCRoMA.."
+			(at -75.54 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "4 Pin Screw Terminal, Power Tap M5 Through Hole, Right Angle"
+			(at 129.54 150.495 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "11"
+			(at -275.54 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "523-AMT0450026DB000G"
+			(at -375.54 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://cz.mouser.com/ProductDetail/Amphenol-Anytek/AMT0450026DB0000G?qs=ST9lo4GX8V3iRKgRrQEIBA%3D%3D"
+			(at -475.54 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Amphenol"
+			(at -575.54 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "AMT0450026DB0000G"
+			(at -675.54 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "4"
+			(uuid "3062b093-3a20-410a-b486-1178abf356dc")
+		)
+		(pin "1"
+			(uuid "9c391f61-3e9d-4bac-8859-f5608d7d3d5e")
+		)
+		(pin "2"
+			(uuid "d2217e2f-cf5d-41d7-8aac-8b2912a949fb")
+		)
+		(pin "3"
+			(uuid "51faa192-1e77-4513-9c8e-d539215fefda")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Module"
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/11fc104d-b92f-4c9f-a285-aeb7e2a3c905"
+					(reference "J12")
+					(unit 1)
+				)
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/b3248a77-3448-4e31-a5c5-adf7d51c2f98"
+					(reference "J17")
+					(unit 1)
+				)
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/d00a1a64-322f-4547-b912-af7a00c5c56d"
+					(reference "J22")
+					(unit 1)
+				)
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/f1b0eb69-7db4-4edc-a7f8-643a13c12e4e"
+					(reference "J7")
+					(unit 1)
+				)
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/ffe5855f-c481-4c9b-acca-01aaa1fbaeaa"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:BAT54J")
+		(at 133.35 71.12 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "dbc20f79-0d00-4dd2-9a1b-9bab9f337517")
+		(property "Reference" "D2"
+			(at 130.81 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BAT54J"
+			(at 135.89 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-323F"
+			(at 133.35 66.675 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54J.pdf"
+			(at 133.35 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "30V 200mA Schottky diode, SOD-323F"
+			(at 133.35 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "774d5b10-39cf-4400-9f3a-08bdfdd2de54")
+		)
+		(pin "1"
+			(uuid "f83fb785-5d52-4f25-9a77-a4d98b670f0b")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Module"
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/11fc104d-b92f-4c9f-a285-aeb7e2a3c905"
+					(reference "D3")
+					(unit 1)
+				)
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/b3248a77-3448-4e31-a5c5-adf7d51c2f98"
+					(reference "D4")
+					(unit 1)
+				)
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/d00a1a64-322f-4547-b912-af7a00c5c56d"
+					(reference "D5")
+					(unit 1)
+				)
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/f1b0eb69-7db4-4edc-a7f8-643a13c12e4e"
+					(reference "D2")
+					(unit 1)
+				)
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/ffe5855f-c481-4c9b-acca-01aaa1fbaeaa"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET60S-D04-3-08-D04-L-V1-S:ET60S-D04-3-08-D04-X-V1-S")
+		(at 154.94 97.79 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f58011c3-721e-4777-9dc6-94154c632b98")
+		(property "Reference" "J10"
+			(at 149.225 47.625 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ET60S-D04-3-08-D04-X-V1-S"
+			(at 163.83 50.165 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "ET60S-D04-3-08-D04-L-V1-S:ET60S-D04-3-08-D04-L-V1-S"
+			(at 154.94 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.94 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 154.94 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MF" "Samtec"
+			(at 154.94 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "14.38mm"
+			(at 154.94 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Package" "None"
+			(at 154.94 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Price" "None"
+			(at 154.94 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Check_prices" "https://www.snapeda.com/parts/ET60S-D04-3-08-D04-L-V1-S/Samtec/view-part/?ref=eda"
+			(at 154.94 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "STANDARD" "Manufacturer recommendations"
+			(at 154.94 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "PARTREV" "F"
+			(at 154.94 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "SnapEDA_Link" "https://www.snapeda.com/parts/ET60S-D04-3-08-D04-L-V1-S/Samtec/view-part/?ref=snap"
+			(at 154.94 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "MP" "ET60S-D04-3-08-D04-L-V1-S"
+			(at 154.94 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Description_1" "EXTreme Ten60Power 60 Amp Signal/Power Combo"
+			(at 154.94 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Availability" "In Stock"
+			(at 154.94 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "MANUFACTURER" "Samtec"
+			(at 154.94 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(pin "P04"
+			(uuid "306b16f8-2260-4f82-99ed-4cc3ab536cbb")
+		)
+		(pin "P02"
+			(uuid "96f658f5-207e-4ce4-b5b7-8772947f2dfe")
+		)
+		(pin "P01"
+			(uuid "be5acec5-fe9c-4015-a387-1b52efd03be3")
+		)
+		(pin "09"
+			(uuid "44f75185-48fe-47aa-9ff6-fbb0151f9e87")
+		)
+		(pin "01"
+			(uuid "2eff4abb-7f10-49fa-b3c7-a25fdade2722")
+		)
+		(pin "11"
+			(uuid "2fc21f1c-3f3f-4663-a1bb-e5d2ce5b67e3")
+		)
+		(pin "P06"
+			(uuid "05fe7b67-1f36-470c-9681-98db54db2a1a")
+		)
+		(pin "P08"
+			(uuid "68ae9299-50a1-4c4c-a679-1e593d5b30fd")
+		)
+		(pin "03"
+			(uuid "63a91f57-cb63-4c52-8277-7503d98c13d3")
+		)
+		(pin "P03"
+			(uuid "943db811-609a-43ae-b3a6-6b956aa942c8")
+		)
+		(pin "02"
+			(uuid "d7906ab6-19a9-482c-9cd3-dc55a7f3f267")
+		)
+		(pin "P05"
+			(uuid "d464e087-5329-483f-a988-a601456a2449")
+		)
+		(pin "P07"
+			(uuid "901280bc-9b51-4eec-9f3a-6a9dd630d1f2")
+		)
+		(pin "08"
+			(uuid "9d82f777-f91f-47d0-aaa0-8134765937ec")
+		)
+		(pin "04"
+			(uuid "73ec592a-fadf-438c-8d14-4b57e3627ffe")
+		)
+		(pin "10"
+			(uuid "c576f1f4-7bde-422f-961f-02bc4ae43ade")
+		)
+		(pin "12"
+			(uuid "f09216de-1c0e-4daa-871a-c92a516262bb")
+		)
+		(pin "06"
+			(uuid "761c3c5f-000d-4b47-898c-00cf40c7e648")
+		)
+		(pin "05"
+			(uuid "501abc7d-9ef8-47fd-b8f7-d62ab99dacf6")
+		)
+		(pin "07"
+			(uuid "6c23d3d2-ce38-4fe7-9e75-6ac1e136d25d")
+		)
+		(pin "18"
+			(uuid "8e0a356f-47c4-4865-9ce4-d1474ff1e34f")
+		)
+		(pin "13"
+			(uuid "997a3610-f4a6-4384-9446-dfd83a8f455e")
+		)
+		(pin "17"
+			(uuid "3c7da613-3d55-4c11-98f6-cc2ec9be8c83")
+		)
+		(pin "15"
+			(uuid "78250c65-3883-4f40-9a58-4d93592999ae")
+		)
+		(pin "16"
+			(uuid "b2bffab5-dd95-425b-8062-6bcbe1eb8198")
+		)
+		(pin "19"
+			(uuid "489db7e6-da3e-46b4-a20d-4d51d880216a")
+		)
+		(pin "20"
+			(uuid "69b48eba-0918-4806-9e2e-fa7c5084b8e5")
+		)
+		(pin "21"
+			(uuid "a22434a2-e6b2-4420-8107-ab5482f7867a")
+		)
+		(pin "14"
+			(uuid "dc9ede9c-8bdc-43f1-8cf9-f1b8ca09080a")
+		)
+		(pin "22"
+			(uuid "723587e8-f4cc-4999-9e6a-7b1a34cefd7c")
+		)
+		(pin "24"
+			(uuid "8eb9551c-ad51-4581-a18e-420ef1aad950")
+		)
+		(pin "23"
+			(uuid "81c1667d-207f-4151-b6e3-8867d3a61077")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Module"
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/11fc104d-b92f-4c9f-a285-aeb7e2a3c905"
+					(reference "J15")
+					(unit 1)
+				)
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/b3248a77-3448-4e31-a5c5-adf7d51c2f98"
+					(reference "J20")
+					(unit 1)
+				)
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/d00a1a64-322f-4547-b912-af7a00c5c56d"
+					(reference "J25")
+					(unit 1)
+				)
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/f1b0eb69-7db4-4edc-a7f8-643a13c12e4e"
+					(reference "J10")
+					(unit 1)
+				)
+				(path "/e0e7dbb3-1aa8-4d16-b77a-a95350920fea/ffe5855f-c481-4c9b-acca-01aaa1fbaeaa"
+					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+)

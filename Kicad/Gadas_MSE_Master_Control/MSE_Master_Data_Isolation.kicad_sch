@@ -1,0 +1,9948 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "045b9744-0215-4813-abdb-1e4ba0953e66")
+	(paper "A4")
+	(lib_symbols
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ISO6721BDR:ISO6721BDR"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 7.62 -8.89 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "ISO6721BDR"
+				(at 7.62 -10.922 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+				(at 0 -17.78 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/iso6721.pdf?ts=1760774855115&ref_url=https%253A%252F%252Fnl.mouser.com%252F"
+				(at -11.43 10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Dual-channel digital isolator,1.8 to 5V, 150Mbs, 3kV"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "Dual-channel digital isolator"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "SOIC*3.9x4.9mm*P1.27mm*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "ISO6721BDR_0_1"
+				(rectangle
+					(start -10.16 7.62)
+					(end 10.16 -7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 6.985) (xy -1.27 4.445)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 3.175) (xy -1.27 0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -0.635) (xy -1.27 -3.175)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -4.445) (xy -1.27 -6.985)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.635 -1.27) (xy -0.635 -2.54) (xy 0.635 -1.905) (xy -0.635 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 1.27) (xy -0.635 1.905) (xy 0.635 2.54) (xy 0.635 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 6.985) (xy 1.27 4.445)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 3.175) (xy 1.27 0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -0.635) (xy 1.27 -3.175)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -4.445) (xy 1.27 -6.985)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "ISO6721BDR_1_1"
+				(pin output line
+					(at -12.7 2.54 0)
+					(length 2.54)
+					(name "VOA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 -2.54 0)
+					(length 2.54)
+					(name "VIB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -3.81 10.16 270)
+					(length 2.54)
+					(name "VDD1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -3.81 -10.16 90)
+					(length 2.54)
+					(name "GND1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 3.81 10.16 270)
+					(length 2.54)
+					(name "VDD2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 3.81 -10.16 90)
+					(length 2.54)
+					(name "GND2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 12.7 2.54 180)
+					(length 2.54)
+					(name "VIA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 12.7 -2.54 180)
+					(length 2.54)
+					(name "VOB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ISO6760FDWR:ISO6760FDWR"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 16.256 -23.622 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "ISO6760FDWR"
+				(at 16.256 -26.162 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "ISO6760FDWR:ISO6760FDWR"
+				(at -2.032 -39.37 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/iso6761.pdf"
+				(at 24.13 -194.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Description" "Digital Isolators General purpose, 50-Mbps, six-channel (6/0) digital isolator"
+				(at 11.684 -37.592 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Height" "2.65"
+				(at 24.13 -394.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Part Number" "595-ISO6760FDWR"
+				(at 24.13 -494.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/ISO6760FDWR?qs=Rp5uXu7WBW%252BSQQPdSQAu8A%3D%3D"
+				(at 24.13 -594.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Name" "Texas Instruments"
+				(at 24.13 -694.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Part_Number" "ISO6760FDWR"
+				(at 24.13 -794.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(symbol "ISO6760FDWR_0_1"
+				(polyline
+					(pts
+						(xy 8.89 0) (xy 8.89 -22.86)
+					)
+					(stroke
+						(width 0)
+						(type dash)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 9.525 -4.445) (xy 9.525 -5.715) (xy 10.795 -5.08) (xy 9.525 -4.445)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 9.525 -6.985) (xy 9.525 -8.255) (xy 10.795 -7.62) (xy 9.525 -6.985)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 9.525 -9.525) (xy 9.525 -10.795) (xy 10.795 -10.16) (xy 9.525 -9.525)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 9.525 -12.065) (xy 9.525 -13.335) (xy 10.795 -12.7) (xy 9.525 -12.065)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 9.525 -14.605) (xy 9.525 -15.875) (xy 10.795 -15.24) (xy 9.525 -14.605)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 9.525 -17.145) (xy 9.525 -18.415) (xy 10.795 -17.78) (xy 9.525 -17.145)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 11.43 0) (xy 11.43 -22.86)
+					)
+					(stroke
+						(width 0)
+						(type dash)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "ISO6760FDWR_1_1"
+				(rectangle
+					(start 0 0)
+					(end 20.32 -22.86)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -2.54 -5.08 0)
+					(length 2.54)
+					(name "INA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -2.54 -7.62 0)
+					(length 2.54)
+					(name "INB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -2.54 -10.16 0)
+					(length 2.54)
+					(name "INC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -2.54 -12.7 0)
+					(length 2.54)
+					(name "IND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -2.54 -15.24 0)
+					(length 2.54)
+					(name "INE"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -2.54 -17.78 0)
+					(length 2.54)
+					(name "INF"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 6.35 2.54 270)
+					(length 2.54)
+					(name "VCC1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 6.35 -25.4 90)
+					(length 2.54)
+					(name "GND1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 13.97 2.54 270)
+					(length 2.54)
+					(name "VCC2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 13.97 -25.4 90)
+					(length 2.54)
+					(name "GND2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 22.86 -5.08 180)
+					(length 2.54)
+					(name "OUTA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 22.86 -7.62 180)
+					(length 2.54)
+					(name "OUTB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 22.86 -10.16 180)
+					(length 2.54)
+					(name "OUTC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 22.86 -12.7 180)
+					(length 2.54)
+					(name "OUTD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 22.86 -15.24 180)
+					(length 2.54)
+					(name "OUTE"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 22.86 -17.78 180)
+					(length 2.54)
+					(name "OUTF"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+3.3V"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "+3.3V"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "+3.3V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3.3V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GNDA"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "GNDA"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "GNDA_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GNDA_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GNDD"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "GNDD"
+				(at 0 -3.175 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "GNDD_0_1"
+				(rectangle
+					(start -1.27 -1.524)
+					(end 1.27 -2.032)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GNDD_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(bus_alias "MASTER"
+		(members "EN[1..5]" "RST[1..5]" "LOCK[1..5]" "INS[1..5]")
+	)
+	(text "DATA ISOLATION"
+		(exclude_from_sim no)
+		(at 233.045 173.99 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "c35d8937-b437-4c82-9158-45fe70fa5734")
+	)
+	(junction
+		(at 132.08 52.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0c4ecf04-c85b-4aba-86b6-46debf571158")
+	)
+	(junction
+		(at 132.08 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "15606193-2f4a-4cda-b71a-fcd7c02fa001")
+	)
+	(junction
+		(at 109.22 125.73)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3c670599-0088-4f4c-8a10-cde9670f3793")
+	)
+	(junction
+		(at 109.22 162.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "73cca57e-2006-4469-b03f-446068d18f43")
+	)
+	(junction
+		(at 109.22 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7bae435e-c0d9-472d-a619-1220e1372a55")
+	)
+	(junction
+		(at 132.08 162.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "81eb2285-3733-4202-aa24-15397a18d6ab")
+	)
+	(junction
+		(at 132.08 125.73)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bbaaa7fc-0a0c-499b-a55a-9f48ff4e6bbc")
+	)
+	(junction
+		(at 127 24.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "be7c5560-a839-4cca-adb9-dcf36abcb879")
+	)
+	(junction
+		(at 109.22 52.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d1b5edba-2bef-4a09-87f5-3943fd7846b5")
+	)
+	(junction
+		(at 114.3 24.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fcb19806-e7eb-4189-b229-257ba344f40e")
+	)
+	(bus_entry
+		(at 46.99 109.22)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "0586382c-642b-424d-90cb-fa23169762fa")
+	)
+	(bus_entry
+		(at 209.55 116.84)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "09f30157-8191-450a-b41a-0d1278090d6b")
+	)
+	(bus_entry
+		(at 46.99 137.16)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "17cd116e-f5c9-4f70-a247-1e38fcfa4e3f")
+	)
+	(bus_entry
+		(at 209.55 91.44)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "196ca444-9dc7-4b6d-912d-4ee2e87effb9")
+	)
+	(bus_entry
+		(at 46.99 114.3)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "1a98d21b-9f2b-4e82-ab5b-ba940c3bc68a")
+	)
+	(bus_entry
+		(at 209.55 101.6)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "1ac6ee70-8977-4470-a428-8182d8d94e4c")
+	)
+	(bus_entry
+		(at 209.55 93.98)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "1cd4c0dc-2363-49d8-b3e0-29cc1daa6fca")
+	)
+	(bus_entry
+		(at 209.55 119.38)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "29ee4eec-4e36-45ad-be98-8f417fef9df8")
+	)
+	(bus_entry
+		(at 209.55 137.16)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "2df9f4af-d41c-4ab7-a303-63db2a1b859b")
+	)
+	(bus_entry
+		(at 209.55 139.7)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "3143b2ee-6264-4723-9a74-9c113d891a1a")
+	)
+	(bus_entry
+		(at 209.55 109.22)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "32a0e071-9886-4c2f-8b6e-71e9125a59ec")
+	)
+	(bus_entry
+		(at 46.99 93.98)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "390d536e-2aab-44b9-afd2-53c3eb534d76")
+	)
+	(bus_entry
+		(at 209.55 104.14)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "41d2fd1b-dae0-4fb8-9be9-30b306cdc01f")
+	)
+	(bus_entry
+		(at 209.55 132.08)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "4288bd31-efa3-4dc2-bfa9-9e9efdf49fd9")
+	)
+	(bus_entry
+		(at 209.55 106.68)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "43eeef87-0db6-47eb-87a1-26f6bdc6b973")
+	)
+	(bus_entry
+		(at 46.99 129.54)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "4a4192e3-abc7-422b-8486-795880ba4379")
+	)
+	(bus_entry
+		(at 46.99 106.68)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "5af096ea-7b8c-4625-8dde-102612add7d5")
+	)
+	(bus_entry
+		(at 209.55 121.92)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "5dec4302-3c9c-4206-9c6d-e9d6c1a22d42")
+	)
+	(bus_entry
+		(at 46.99 101.6)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "64c40e3b-a1c1-44d5-aa35-15fb40277c7b")
+	)
+	(bus_entry
+		(at 46.99 139.7)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "75bb4af1-e27a-4711-965d-9b8ad55b6d38")
+	)
+	(bus_entry
+		(at 209.55 129.54)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "772b3476-7378-403f-9364-c2c102a923ad")
+	)
+	(bus_entry
+		(at 209.55 124.46)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "7abe1432-b1ed-433b-8d61-de9769c8105d")
+	)
+	(bus_entry
+		(at 46.99 127)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "80bc3fd3-1e78-4354-a7dc-5880111e2b57")
+	)
+	(bus_entry
+		(at 209.55 134.62)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "831c30b6-8b43-45e8-a06a-ea28a53dafb2")
+	)
+	(bus_entry
+		(at 46.99 132.08)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "86b6e21a-14b9-464a-bfa4-28bc64aee8b1")
+	)
+	(bus_entry
+		(at 46.99 119.38)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "9aa246e2-7966-4fa6-be25-3e9511e950a8")
+	)
+	(bus_entry
+		(at 209.55 99.06)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "9c550be5-7747-4d09-9baf-a5c37286a3cf")
+	)
+	(bus_entry
+		(at 46.99 111.76)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "a02fc7ce-8a10-43d6-af7d-07f8e5362cf3")
+	)
+	(bus_entry
+		(at 46.99 104.14)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "a1847bb5-de07-47ac-a8d2-8bc9dc93a615")
+	)
+	(bus_entry
+		(at 46.99 134.62)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "a4a7ac04-f1d9-4e01-be6a-053454150170")
+	)
+	(bus_entry
+		(at 46.99 99.06)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "bf0919fa-4465-4133-9b4c-7855deed3de7")
+	)
+	(bus_entry
+		(at 46.99 91.44)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "c2d4bbce-0ca3-4138-b524-79456d1884e9")
+	)
+	(bus_entry
+		(at 209.55 114.3)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "ce405a7f-2a0b-4022-ba9c-6cff823b3daf")
+	)
+	(bus_entry
+		(at 209.55 127)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "d81265ab-638b-4f3c-99f8-2044d72d2e6d")
+	)
+	(bus_entry
+		(at 209.55 111.76)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "de9a3bf6-95b0-4e31-8463-7a956001d816")
+	)
+	(bus_entry
+		(at 46.99 121.92)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "e4349e19-6dfd-4e38-b7bb-5e79a6c427d7")
+	)
+	(bus_entry
+		(at 209.55 96.52)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "e712b1fc-ead9-4291-a712-f10191c36644")
+	)
+	(bus_entry
+		(at 46.99 124.46)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "f3f3be58-a863-4fdc-8495-70e01a8790f5")
+	)
+	(bus_entry
+		(at 46.99 116.84)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "f7be433e-662e-45b8-8592-42f42baa5da6")
+	)
+	(bus_entry
+		(at 46.99 96.52)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "ffd88cb8-7236-40a8-9c64-3ef2f74d04c8")
+	)
+	(wire
+		(pts
+			(xy 124.46 92.71) (xy 124.46 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00906265-e250-4588-a2cf-f56ed32e5ffe")
+	)
+	(wire
+		(pts
+			(xy 101.6 76.2) (xy 107.95 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "021251d8-a62b-43ea-9672-078929376bc9")
+	)
+	(wire
+		(pts
+			(xy 142.24 129.54) (xy 143.51 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02bfec93-9adf-4e0b-a1fb-7f98792745ef")
+	)
+	(wire
+		(pts
+			(xy 95.25 100.33) (xy 107.95 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "03723018-9260-4dea-9f03-418728f0f4ad")
+	)
+	(wire
+		(pts
+			(xy 49.53 114.3) (xy 60.96 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "0388285e-afdc-4a75-82fc-a8d36488f50a")
+	)
+	(wire
+		(pts
+			(xy 49.53 134.62) (xy 60.96 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "047944e1-fcf7-42c5-835c-8a9a5ef3a2ed")
+	)
+	(bus
+		(pts
+			(xy 46.99 124.46) (xy 46.99 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07462f3d-34e4-479c-b173-76df86db16b0")
+	)
+	(bus
+		(pts
+			(xy 209.55 109.22) (xy 209.55 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "076a4152-5465-435a-b791-311cb7451078")
+	)
+	(wire
+		(pts
+			(xy 101.6 24.13) (xy 100.33 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "078a81e7-119b-46b0-9bd5-0c2d78d84af4")
+	)
+	(wire
+		(pts
+			(xy 95.25 71.12) (xy 107.95 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "08d1343f-0777-43a8-b5da-20470db6aba1")
+	)
+	(polyline
+		(pts
+			(xy 119.38 154.94) (xy 119.38 168.91)
+		)
+		(stroke
+			(width 0)
+			(type dash)
+			(color 0 0 0 1)
+		)
+		(uuid "08ddd2b8-cf26-4b7e-bd2e-d41eba2b012a")
+	)
+	(wire
+		(pts
+			(xy 212.09 119.38) (xy 223.52 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "0ae9ae09-d068-4267-b3cb-1b36337400a8")
+	)
+	(wire
+		(pts
+			(xy 116.84 46.99) (xy 116.84 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c3ad17a-185e-4301-8312-a4ae9b2367d1")
+	)
+	(wire
+		(pts
+			(xy 116.84 24.13) (xy 116.84 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ed0d17a-bb60-438d-a545-2ea0e15f8a50")
+	)
+	(wire
+		(pts
+			(xy 212.09 137.16) (xy 223.52 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "0fc92807-29cd-4e85-8c1d-5257213cef8c")
+	)
+	(wire
+		(pts
+			(xy 133.35 39.37) (xy 138.43 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 255 1)
+		)
+		(uuid "104630f6-8704-4efd-9ab0-3a1d24d81fe8")
+	)
+	(bus
+		(pts
+			(xy 46.99 132.08) (xy 46.99 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12af7992-54de-4aed-81dd-5b4287aa07a5")
+	)
+	(wire
+		(pts
+			(xy 49.53 121.92) (xy 60.96 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "14870da6-5d4b-4cf4-a109-c648a5944834")
+	)
+	(wire
+		(pts
+			(xy 116.84 55.88) (xy 116.84 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15f738af-e877-4688-8a87-602bda043191")
+	)
+	(bus
+		(pts
+			(xy 209.55 116.84) (xy 209.55 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16d62f3f-faae-4edd-87e6-725c9d805362")
+	)
+	(polyline
+		(pts
+			(xy 119.38 12.7) (xy 119.38 29.21)
+		)
+		(stroke
+			(width 0)
+			(type dash)
+			(color 0 0 0 1)
+		)
+		(uuid "181feb7f-3e48-405d-ad02-d70d9599df0b")
+	)
+	(wire
+		(pts
+			(xy 133.35 105.41) (xy 146.05 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "18fc5fcc-c030-4356-a019-e3f7ae88c867")
+	)
+	(wire
+		(pts
+			(xy 101.6 113.03) (xy 107.95 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "196d534e-c9e5-4acd-8dcd-4d5ecc46aead")
+	)
+	(bus
+		(pts
+			(xy 209.55 104.14) (xy 209.55 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a5f140a-5950-4b6e-b689-b8766655c191")
+	)
+	(wire
+		(pts
+			(xy 142.24 55.88) (xy 143.51 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c6491b0-a4d8-4ee9-b565-04498ba6a7ea")
+	)
+	(wire
+		(pts
+			(xy 134.62 129.54) (xy 132.08 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ddc4373-dc96-4377-af52-8a6e160f2f99")
+	)
+	(wire
+		(pts
+			(xy 212.09 109.22) (xy 223.52 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "20e6a794-1e7f-4df2-9ae4-6c7c401092d7")
+	)
+	(wire
+		(pts
+			(xy 49.53 116.84) (xy 60.96 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "25385c44-8bd5-4df7-966e-76987ce90670")
+	)
+	(bus
+		(pts
+			(xy 209.55 127) (xy 209.55 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25419fb7-2679-4594-bd4f-405618697c0a")
+	)
+	(bus
+		(pts
+			(xy 209.55 91.44) (xy 209.55 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "256b300c-3090-4fdf-9e7d-3e3db33cabea")
+	)
+	(wire
+		(pts
+			(xy 124.46 129.54) (xy 124.46 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "256cdd81-173d-44fb-926d-968c9c244d90")
+	)
+	(wire
+		(pts
+			(xy 49.53 99.06) (xy 60.96 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "25ad43cf-1dd8-4614-8c54-d1a4df5c72ed")
+	)
+	(bus
+		(pts
+			(xy 209.55 93.98) (xy 209.55 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "263f23f0-d63b-4089-8c5c-5d44de30a88f")
+	)
+	(wire
+		(pts
+			(xy 113.03 48.26) (xy 116.84 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2643d87c-ffc1-438b-a40d-57d4a91c5386")
+	)
+	(bus
+		(pts
+			(xy 46.99 99.06) (xy 46.99 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26ca8632-5c72-4471-8668-a20851588b65")
+	)
+	(wire
+		(pts
+			(xy 133.35 110.49) (xy 146.05 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "2855f6f2-d9ca-4d81-aad4-ed497e70ed26")
+	)
+	(wire
+		(pts
+			(xy 142.24 92.71) (xy 143.51 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29432974-9967-4ef2-bf8e-3f0112a54a09")
+	)
+	(wire
+		(pts
+			(xy 139.7 76.2) (xy 133.35 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a78f1b3-d396-40b6-84b6-5a1b7c7893bb")
+	)
+	(polyline
+		(pts
+			(xy 121.92 191.77) (xy 121.92 198.12)
+		)
+		(stroke
+			(width 0)
+			(type dash)
+			(color 0 0 0 1)
+		)
+		(uuid "2ac92522-8f68-46d2-ac36-5c245059dd16")
+	)
+	(wire
+		(pts
+			(xy 116.84 129.54) (xy 116.84 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d269254-78d0-4809-8b69-f530bbe4c7d7")
+	)
+	(wire
+		(pts
+			(xy 212.09 139.7) (xy 223.52 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "2e7e2479-9f41-478a-9482-03f77e57fa88")
+	)
+	(wire
+		(pts
+			(xy 49.53 104.14) (xy 60.96 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "2f242f06-c46d-4abc-b6a0-28fa99ce9f93")
+	)
+	(wire
+		(pts
+			(xy 95.25 66.04) (xy 107.95 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "2f5de71a-93da-4067-a25d-1e29dd8739bb")
+	)
+	(wire
+		(pts
+			(xy 116.84 194.31) (xy 116.84 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31ffb4a3-231d-44da-ae39-7296d0a05a96")
+	)
+	(wire
+		(pts
+			(xy 109.22 88.9) (xy 97.79 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32f00339-e55f-480c-9a6f-20021f95a77b")
+	)
+	(wire
+		(pts
+			(xy 95.25 110.49) (xy 107.95 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "35e3a764-1949-4126-85da-d6e8d1911265")
+	)
+	(wire
+		(pts
+			(xy 116.84 157.48) (xy 116.84 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37d86a8c-dd59-4bfb-8041-3295ef1f1375")
+	)
+	(bus
+		(pts
+			(xy 46.99 137.16) (xy 46.99 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c40a824-3389-489a-9dce-c3db4ccbec40")
+	)
+	(wire
+		(pts
+			(xy 113.03 85.09) (xy 116.84 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d120604-f48c-42b9-a528-9e611faea274")
+	)
+	(wire
+		(pts
+			(xy 212.09 121.92) (xy 223.52 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "3de69135-4ae9-4101-8d34-8392cbe3497f")
+	)
+	(wire
+		(pts
+			(xy 212.09 134.62) (xy 223.52 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "3e470ff9-e755-4fdf-96c2-3cf017a48f29")
+	)
+	(wire
+		(pts
+			(xy 95.25 147.32) (xy 107.95 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "3e7a34ff-d325-4d75-a8bb-13c3ee186807")
+	)
+	(wire
+		(pts
+			(xy 132.08 162.56) (xy 143.51 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e8d0a49-a614-4114-98a4-91ff196fecda")
+	)
+	(wire
+		(pts
+			(xy 139.7 113.03) (xy 133.35 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40f32469-76b3-4408-b77a-2fb2b092400f")
+	)
+	(wire
+		(pts
+			(xy 109.22 162.56) (xy 97.79 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40fcfb0f-42eb-4ab5-bd73-cfaf7c4d316f")
+	)
+	(wire
+		(pts
+			(xy 116.84 120.65) (xy 116.84 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "431e0bb9-0ecc-4750-9a4f-3b3abc531667")
+	)
+	(wire
+		(pts
+			(xy 49.53 124.46) (xy 60.96 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "433dd323-5703-45e2-8f31-2b643c122525")
+	)
+	(wire
+		(pts
+			(xy 95.25 68.58) (xy 107.95 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "436fa24a-bc82-445d-ad0a-546b4a46fd6e")
+	)
+	(wire
+		(pts
+			(xy 106.68 129.54) (xy 109.22 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43e68afd-0d36-4080-9f13-896998e35bf3")
+	)
+	(wire
+		(pts
+			(xy 124.46 158.75) (xy 124.46 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4411d827-b4cf-4a92-a526-743f8c6f68fd")
+	)
+	(bus
+		(pts
+			(xy 46.99 129.54) (xy 46.99 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44bab980-636e-4f2f-baeb-5a3b0e490ef1")
+	)
+	(wire
+		(pts
+			(xy 124.46 24.13) (xy 127 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46c6839c-ee81-4e35-b5a6-544595d797ac")
+	)
+	(wire
+		(pts
+			(xy 107.95 34.29) (xy 102.87 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 255 1)
+		)
+		(uuid "4841a83b-a2cd-4265-b73c-4166231e40d8")
+	)
+	(wire
+		(pts
+			(xy 116.84 125.73) (xy 109.22 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "497b3490-22c1-4bd0-a780-977b6683d845")
+	)
+	(wire
+		(pts
+			(xy 204.47 54.61) (xy 204.47 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c41210b-d794-4837-800e-c60354b6d7d4")
+	)
+	(wire
+		(pts
+			(xy 124.46 52.07) (xy 132.08 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c6e42e6-4d2f-4555-ade5-5f9382b0577c")
+	)
+	(wire
+		(pts
+			(xy 133.35 184.15) (xy 146.05 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "4c6f78ce-78e5-401d-ab85-9ea69c6cfdbd")
+	)
+	(wire
+		(pts
+			(xy 212.09 101.6) (xy 223.52 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "4c799531-5b67-4451-84b4-119e4536ddb8")
+	)
+	(bus
+		(pts
+			(xy 209.55 134.62) (xy 209.55 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4cb73a32-afbb-4669-a319-1bb1a7a15078")
+	)
+	(bus
+		(pts
+			(xy 209.55 129.54) (xy 209.55 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e1d6433-bb65-40c6-8337-fec864b42774")
+	)
+	(wire
+		(pts
+			(xy 43.18 53.34) (xy 43.18 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e3f2f85-b5b2-4089-b2b2-cdd71854954d")
+	)
+	(wire
+		(pts
+			(xy 95.25 105.41) (xy 107.95 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "4e6605ef-a04b-476b-a95b-552fbf842d5e")
+	)
+	(wire
+		(pts
+			(xy 133.35 102.87) (xy 146.05 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "4e8f23c9-abe7-4c42-87c4-f6ab54c0ae3a")
+	)
+	(wire
+		(pts
+			(xy 95.25 179.07) (xy 107.95 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "4f4a1c15-78b6-4a5a-87fb-0a0eb189f96f")
+	)
+	(bus
+		(pts
+			(xy 46.99 109.22) (xy 46.99 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50a0241c-ead6-4327-a5c1-fa96e6d32e77")
+	)
+	(wire
+		(pts
+			(xy 127 24.13) (xy 132.08 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50c5c8c2-f3e5-42e5-8efc-1951c49fc2e9")
+	)
+	(bus
+		(pts
+			(xy 46.99 91.44) (xy 46.99 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "564081cc-25df-486c-8bae-9ac2d9e48cb7")
+	)
+	(wire
+		(pts
+			(xy 43.18 44.45) (xy 43.18 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "567bd60c-1376-4c43-8ad3-b97b190659a0")
+	)
+	(wire
+		(pts
+			(xy 49.53 96.52) (xy 60.96 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "5682b39e-6ba1-47c6-949c-13c83e60da56")
+	)
+	(wire
+		(pts
+			(xy 116.84 166.37) (xy 116.84 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56ab959a-4c77-40a3-a2bd-f3cf60a519a4")
+	)
+	(wire
+		(pts
+			(xy 139.7 149.86) (xy 133.35 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57da69ed-b9d0-418d-bc01-e162d9741765")
+	)
+	(wire
+		(pts
+			(xy 49.53 101.6) (xy 60.96 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "588f01c2-e309-4cc5-83dd-c64e3ce7197f")
+	)
+	(wire
+		(pts
+			(xy 142.24 166.37) (xy 143.51 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a817a63-a34f-4acd-b8f2-26ea2ab61525")
+	)
+	(wire
+		(pts
+			(xy 212.09 96.52) (xy 223.52 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "5b2a0d9a-bd5d-443c-812a-e2178f93ff8f")
+	)
+	(wire
+		(pts
+			(xy 99.06 92.71) (xy 97.79 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5bb02fa7-7e3c-477f-82a9-e1b85e184c5a")
+	)
+	(bus
+		(pts
+			(xy 46.99 106.68) (xy 46.99 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5cced023-7eed-4451-bf1b-7bf14e4cade6")
+	)
+	(wire
+		(pts
+			(xy 95.25 173.99) (xy 107.95 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "5d6c6152-a005-40e0-b4da-53633e8ce056")
+	)
+	(wire
+		(pts
+			(xy 133.35 34.29) (xy 138.43 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 255 1)
+		)
+		(uuid "5e4c7e5f-be48-4ef9-9398-27f515861f84")
+	)
+	(wire
+		(pts
+			(xy 132.08 125.73) (xy 143.51 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f80fc91-3c24-43f8-bd28-0d2264d34606")
+	)
+	(bus
+		(pts
+			(xy 46.99 111.76) (xy 46.99 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5fe9d7e0-8df4-4d56-bd07-c70bd115fccf")
+	)
+	(wire
+		(pts
+			(xy 133.35 137.16) (xy 146.05 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "623622f4-251d-49e5-9047-0abb983a8df4")
+	)
+	(wire
+		(pts
+			(xy 212.09 124.46) (xy 223.52 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "632eb330-c4b5-4bca-85f8-3ae267697650")
+	)
+	(wire
+		(pts
+			(xy 49.53 119.38) (xy 60.96 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "63d8b563-538a-4c5b-8da1-c9ee8464befd")
+	)
+	(bus
+		(pts
+			(xy 44.45 88.9) (xy 46.99 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "656771a2-b532-4d06-8b78-b0622184adfe")
+	)
+	(wire
+		(pts
+			(xy 95.25 181.61) (xy 107.95 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "6610dea6-7f96-4050-8e3c-8606923844a8")
+	)
+	(wire
+		(pts
+			(xy 109.22 166.37) (xy 109.22 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6841a3cf-ad47-4cc7-8be0-aa34a8504acf")
+	)
+	(bus
+		(pts
+			(xy 46.99 134.62) (xy 46.99 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "687cd281-5ef1-495b-99f4-3d8c84dc09c8")
+	)
+	(wire
+		(pts
+			(xy 132.08 166.37) (xy 132.08 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a3a74a1-5973-4116-9582-33dbcd14fcf3")
+	)
+	(wire
+		(pts
+			(xy 95.25 73.66) (xy 107.95 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "6ad86d47-fc52-4916-bc5d-10459fc9dfae")
+	)
+	(wire
+		(pts
+			(xy 212.09 99.06) (xy 223.52 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "6f0d975a-1c14-46ed-8224-4702fff69d6c")
+	)
+	(wire
+		(pts
+			(xy 133.35 139.7) (xy 146.05 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "702efa79-9b2d-4344-9a29-600cf5519191")
+	)
+	(wire
+		(pts
+			(xy 49.53 137.16) (xy 60.96 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "7052842e-4eaa-44bc-b855-d92a9ae2f254")
+	)
+	(bus
+		(pts
+			(xy 209.55 132.08) (xy 209.55 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "716f7e5b-efc9-4676-9026-2c8032aee1b5")
+	)
+	(bus
+		(pts
+			(xy 209.55 111.76) (xy 209.55 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71e70048-12b6-400c-9479-c1ccbc99277f")
+	)
+	(bus
+		(pts
+			(xy 209.55 121.92) (xy 209.55 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72736954-e772-4b4f-925a-32eb38524fc2")
+	)
+	(wire
+		(pts
+			(xy 212.09 142.24) (xy 223.52 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "74547552-3fe6-47a6-9715-6c6d3a31b5cc")
+	)
+	(wire
+		(pts
+			(xy 95.25 139.7) (xy 107.95 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "75a6e4f6-6ea0-4164-859a-7df3744dc63a")
+	)
+	(bus
+		(pts
+			(xy 46.99 93.98) (xy 46.99 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "771a685f-7ff4-4a6d-b5cd-6002e348c61b")
+	)
+	(wire
+		(pts
+			(xy 219.71 54.61) (xy 219.71 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "773adfbf-b030-4137-bb16-3ebbc1275ddf")
+	)
+	(wire
+		(pts
+			(xy 132.08 52.07) (xy 143.51 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d2f2a51-0d60-4ecf-ac5a-c02797815bf0")
+	)
+	(wire
+		(pts
+			(xy 219.71 45.72) (xy 219.71 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e13fc1e-4522-47e1-948c-9014a29e2368")
+	)
+	(wire
+		(pts
+			(xy 133.35 73.66) (xy 146.05 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "7e1d2321-c529-4660-80aa-c39cec491070")
+	)
+	(wire
+		(pts
+			(xy 114.3 17.78) (xy 114.3 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e521a71-1455-4cec-b8e1-91631825f74e")
+	)
+	(wire
+		(pts
+			(xy 133.35 147.32) (xy 146.05 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "7e6c925b-5f84-4c00-ac6c-2b2e0344288e")
+	)
+	(bus
+		(pts
+			(xy 207.01 88.9) (xy 209.55 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ee1308c-4439-4e32-9898-6e3c5379e279")
+	)
+	(bus
+		(pts
+			(xy 209.55 88.9) (xy 209.55 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "817bd06b-b580-4a27-af83-5520783f5168")
+	)
+	(wire
+		(pts
+			(xy 133.35 173.99) (xy 146.05 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "833ee416-003d-4696-ad35-9e46bb468ec2")
+	)
+	(wire
+		(pts
+			(xy 109.22 125.73) (xy 97.79 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83947f57-6a48-4c53-831d-160833e2af61")
+	)
+	(bus
+		(pts
+			(xy 46.99 116.84) (xy 46.99 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83b45b1f-d7cf-483f-ab78-3cf77dbfa628")
+	)
+	(bus
+		(pts
+			(xy 46.99 119.38) (xy 46.99 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8568f258-aa3d-4070-be05-8f0808fed1fb")
+	)
+	(wire
+		(pts
+			(xy 58.42 53.34) (xy 58.42 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85de1ccf-0f5c-4aed-9457-57f961e03c43")
+	)
+	(wire
+		(pts
+			(xy 116.84 162.56) (xy 109.22 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "868a2570-ce4f-4a96-960d-66d7cf64e64e")
+	)
+	(wire
+		(pts
+			(xy 95.25 144.78) (xy 107.95 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "898e479d-634f-4547-a413-b4aae6cb339e")
+	)
+	(wire
+		(pts
+			(xy 124.46 24.13) (xy 124.46 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a17c937-70a3-4a0f-b96b-2ed00335d887")
+	)
+	(bus
+		(pts
+			(xy 46.99 88.9) (xy 46.99 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e7969b3-f5af-49e5-b40a-c4e6f7dfa66e")
+	)
+	(wire
+		(pts
+			(xy 212.09 132.08) (xy 223.52 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "8ef9a7ae-8be6-4dec-b8bd-0a92cade823a")
+	)
+	(wire
+		(pts
+			(xy 133.35 179.07) (xy 146.05 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "8fddd11d-4e93-457b-9a46-e0042267ab6a")
+	)
+	(wire
+		(pts
+			(xy 212.09 93.98) (xy 223.52 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "90f3dd8f-b196-4943-9f74-9d09ed7defe8")
+	)
+	(wire
+		(pts
+			(xy 99.06 129.54) (xy 97.79 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9136c92a-5fc5-45d3-802d-200369409f3e")
+	)
+	(wire
+		(pts
+			(xy 116.84 88.9) (xy 109.22 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "917a809d-89e3-46d5-b62b-764bb774dfb0")
+	)
+	(bus
+		(pts
+			(xy 209.55 96.52) (xy 209.55 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91943237-282c-4369-8c37-886051133fcb")
+	)
+	(wire
+		(pts
+			(xy 124.46 166.37) (xy 124.46 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "937ff9af-2ea4-4348-882f-bfdedcc6a23c")
+	)
+	(wire
+		(pts
+			(xy 133.35 107.95) (xy 146.05 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "93953186-edde-4e92-b0ae-2f6495d23028")
+	)
+	(wire
+		(pts
+			(xy 106.68 92.71) (xy 109.22 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93c993ce-4dfc-400f-b905-14196981014d")
+	)
+	(wire
+		(pts
+			(xy 95.25 184.15) (xy 107.95 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "93ffe19e-e39d-479b-9cf5-574a47634ffc")
+	)
+	(wire
+		(pts
+			(xy 116.84 92.71) (xy 116.84 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "941964a7-866d-4305-8348-01890e5c441a")
+	)
+	(wire
+		(pts
+			(xy 124.46 55.88) (xy 124.46 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94781e52-f45c-4f7a-88ba-cf320de56345")
+	)
+	(wire
+		(pts
+			(xy 133.35 142.24) (xy 146.05 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "97075cc8-ad92-4c75-a8f1-551d7c27fe0d")
+	)
+	(wire
+		(pts
+			(xy 133.35 66.04) (xy 146.05 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "971ed449-847a-4157-b339-7fc3890ec689")
+	)
+	(wire
+		(pts
+			(xy 124.46 125.73) (xy 132.08 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "976c4884-9194-4e1b-bdd1-e06b96b0a32f")
+	)
+	(polyline
+		(pts
+			(xy 119.38 118.11) (xy 119.38 132.08)
+		)
+		(stroke
+			(width 0)
+			(type dash)
+			(color 0 0 0 1)
+		)
+		(uuid "97f13d94-09cc-47ef-8c96-1c50ebdbd53d")
+	)
+	(wire
+		(pts
+			(xy 49.53 129.54) (xy 60.96 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "9aa3c600-233d-416e-8350-437527cb4f41")
+	)
+	(wire
+		(pts
+			(xy 124.46 121.92) (xy 124.46 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b033f83-e896-4ced-bcdf-418a5f93e0d2")
+	)
+	(wire
+		(pts
+			(xy 127 17.78) (xy 127 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c65e3c4-e991-426d-9f43-8d8b75e2b289")
+	)
+	(wire
+		(pts
+			(xy 116.84 83.82) (xy 116.84 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d3f4b9e-3df1-4187-9c1c-4db6fcd579fd")
+	)
+	(wire
+		(pts
+			(xy 101.6 186.69) (xy 107.95 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9dbb87ec-7ab7-46a0-a590-46534a0b26d0")
+	)
+	(wire
+		(pts
+			(xy 49.53 127) (xy 60.96 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "9fb43bbc-b17f-476d-a4b0-8d5316870cb3")
+	)
+	(wire
+		(pts
+			(xy 133.35 100.33) (xy 146.05 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "a0402b41-1fd0-4657-9af5-03f8bdcbcb60")
+	)
+	(bus
+		(pts
+			(xy 209.55 99.06) (xy 209.55 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1cfaca9-59cd-4c44-a160-978cf789b3e8")
+	)
+	(wire
+		(pts
+			(xy 134.62 55.88) (xy 132.08 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2342599-91ba-4b19-8aac-65706f967483")
+	)
+	(wire
+		(pts
+			(xy 95.25 63.5) (xy 107.95 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "a4ac7a56-9607-4e33-bb6e-e8bd9f1751b9")
+	)
+	(bus
+		(pts
+			(xy 46.99 127) (xy 46.99 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6cd833c-6149-4d3e-9ac2-0a0ed9bc541a")
+	)
+	(polyline
+		(pts
+			(xy 121.92 44.45) (xy 121.92 58.42)
+		)
+		(stroke
+			(width 0)
+			(type dash)
+			(color 0 0 0 1)
+		)
+		(uuid "a730a12a-0655-4662-9416-686bedfe4dc3")
+	)
+	(polyline
+		(pts
+			(xy 119.38 81.28) (xy 119.38 95.25)
+		)
+		(stroke
+			(width 0)
+			(type dash)
+			(color 0 0 0 1)
+		)
+		(uuid "a76c91dd-44e4-41c0-9b1f-2ede40a800eb")
+	)
+	(wire
+		(pts
+			(xy 128.27 195.58) (xy 124.46 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a90e1fd4-63b0-41ee-8c41-cb8301dac3af")
+	)
+	(wire
+		(pts
+			(xy 128.27 48.26) (xy 124.46 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a970512c-14af-49a6-a9b5-7924fb8fc5ee")
+	)
+	(wire
+		(pts
+			(xy 49.53 109.22) (xy 60.96 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "a9f9c6ff-2903-46d0-982f-bb8381423ac7")
+	)
+	(bus
+		(pts
+			(xy 46.99 96.52) (xy 46.99 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ada7754c-e569-4ef8-886a-edec1e815a20")
+	)
+	(wire
+		(pts
+			(xy 133.35 176.53) (xy 146.05 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "adaa7d30-01c0-454c-a787-85f5a9c011a9")
+	)
+	(wire
+		(pts
+			(xy 49.53 132.08) (xy 60.96 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "af2cc87a-5231-4514-be48-ecb7d7ed5c2b")
+	)
+	(polyline
+		(pts
+			(xy 121.92 118.11) (xy 121.92 132.08)
+		)
+		(stroke
+			(width 0)
+			(type dash)
+			(color 0 0 0 1)
+		)
+		(uuid "b11fdae4-7a45-4bcc-9e2f-4952bb8903db")
+	)
+	(wire
+		(pts
+			(xy 124.46 162.56) (xy 132.08 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b150e75e-463c-429e-8132-da3b98f07454")
+	)
+	(wire
+		(pts
+			(xy 132.08 88.9) (xy 143.51 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2160802-2bf6-46d2-a26a-c1565b3c9496")
+	)
+	(wire
+		(pts
+			(xy 101.6 149.86) (xy 107.95 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2b02cce-6c62-42e4-b3e0-b0f7c36c7a52")
+	)
+	(wire
+		(pts
+			(xy 132.08 55.88) (xy 132.08 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2c947b5-afa4-433e-bad2-3a5e7f9fe8ee")
+	)
+	(wire
+		(pts
+			(xy 212.09 127) (xy 223.52 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "b317e186-768f-4a7a-a678-2fbf65730ce1")
+	)
+	(wire
+		(pts
+			(xy 106.68 166.37) (xy 109.22 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b38114ef-c6b6-4987-9fce-0117b66647ec")
+	)
+	(wire
+		(pts
+			(xy 49.53 139.7) (xy 60.96 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "b4687445-adf1-469b-a456-7d43e3f5d8e4")
+	)
+	(wire
+		(pts
+			(xy 95.25 102.87) (xy 107.95 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "b5a16ce3-a54f-449b-865a-b88d9018aba6")
+	)
+	(polyline
+		(pts
+			(xy 119.38 191.77) (xy 119.38 198.12)
+		)
+		(stroke
+			(width 0)
+			(type dash)
+			(color 0 0 0 1)
+		)
+		(uuid "b6758421-b892-4043-8a99-4c3ad1fd2fc8")
+	)
+	(wire
+		(pts
+			(xy 204.47 45.72) (xy 204.47 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba8df9ad-c703-4c06-a572-6ab0e4f993cd")
+	)
+	(wire
+		(pts
+			(xy 212.09 129.54) (xy 223.52 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "bbb6d5fa-0d66-435a-bdce-af7bfc2159d3")
+	)
+	(wire
+		(pts
+			(xy 109.22 92.71) (xy 109.22 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc29642d-8975-44db-b47b-ec3fa7911a5b")
+	)
+	(wire
+		(pts
+			(xy 133.35 144.78) (xy 146.05 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "be22ffbb-5d0f-4e45-9657-b6c0cd6c8a9b")
+	)
+	(wire
+		(pts
+			(xy 133.35 63.5) (xy 146.05 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "becd4590-70e2-4aa8-be79-8d9ff7d47356")
+	)
+	(wire
+		(pts
+			(xy 49.53 106.68) (xy 60.96 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "bedb822c-605d-4719-b298-17833ee08cb2")
+	)
+	(wire
+		(pts
+			(xy 116.84 24.13) (xy 114.3 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf287b59-1dfb-40b8-9d88-295050130271")
+	)
+	(wire
+		(pts
+			(xy 133.35 181.61) (xy 146.05 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "bf3baef1-6d8c-4ade-9495-5467b6f69029")
+	)
+	(wire
+		(pts
+			(xy 124.46 48.26) (xy 124.46 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c024eb5b-cfe0-4727-a2d1-d5a40eba1964")
+	)
+	(wire
+		(pts
+			(xy 107.95 39.37) (xy 102.87 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 255 1)
+		)
+		(uuid "c071f0df-feab-4373-9e5d-8240d9132099")
+	)
+	(wire
+		(pts
+			(xy 124.46 88.9) (xy 132.08 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0a61e3f-6a50-41d9-baae-a75b03ff2655")
+	)
+	(wire
+		(pts
+			(xy 49.53 142.24) (xy 60.96 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "c0ba06db-d19c-4abe-9250-4d0f7ee7bd42")
+	)
+	(wire
+		(pts
+			(xy 109.22 129.54) (xy 109.22 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0e40bcf-3825-44c5-9491-c584d7a3c3fa")
+	)
+	(wire
+		(pts
+			(xy 114.3 24.13) (xy 109.22 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c19816aa-70b7-4db0-a85b-723ec5592cf5")
+	)
+	(wire
+		(pts
+			(xy 212.09 116.84) (xy 223.52 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "c236d55d-fa30-4d10-9a5d-e011f1b2c61c")
+	)
+	(polyline
+		(pts
+			(xy 121.92 154.94) (xy 121.92 168.91)
+		)
+		(stroke
+			(width 0)
+			(type dash)
+			(color 0 0 0 1)
+		)
+		(uuid "c3f462cf-e3a4-4a9a-9b43-7b3bf449f2c4")
+	)
+	(bus
+		(pts
+			(xy 209.55 119.38) (xy 209.55 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5587c6a-4114-44c9-9803-5e445a0ad5f0")
+	)
+	(polyline
+		(pts
+			(xy 121.92 81.28) (xy 121.92 95.25)
+		)
+		(stroke
+			(width 0)
+			(type dash)
+			(color 0 0 0 1)
+		)
+		(uuid "c58ca77d-45d8-4134-9ac4-ec93b50b0df6")
+	)
+	(wire
+		(pts
+			(xy 212.09 106.68) (xy 223.52 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "c5b30921-e021-46e2-a490-21ce90f7201c")
+	)
+	(wire
+		(pts
+			(xy 58.42 44.45) (xy 58.42 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbd6d336-76de-445b-ae9a-0bfe84b4bd16")
+	)
+	(wire
+		(pts
+			(xy 106.68 55.88) (xy 109.22 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc921b6b-7336-415c-a340-1ca942ba7014")
+	)
+	(bus
+		(pts
+			(xy 46.99 121.92) (xy 46.99 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ccca6d7e-2614-489b-af08-acf1cdb3fe73")
+	)
+	(bus
+		(pts
+			(xy 209.55 101.6) (xy 209.55 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d15f821a-c77f-4de9-be5b-c164e7160bcb")
+	)
+	(wire
+		(pts
+			(xy 212.09 114.3) (xy 223.52 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "d4899bde-f396-49d1-aad9-22b710aba409")
+	)
+	(wire
+		(pts
+			(xy 109.22 55.88) (xy 109.22 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d556b83d-bb6f-4718-b7ae-3aeaa271085b")
+	)
+	(wire
+		(pts
+			(xy 212.09 104.14) (xy 223.52 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "d902737f-aa85-45fb-b6fe-ebf93c71f84f")
+	)
+	(wire
+		(pts
+			(xy 124.46 195.58) (xy 124.46 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d976e7a0-5c8a-4ea8-a79d-35e518a8ada3")
+	)
+	(wire
+		(pts
+			(xy 95.25 176.53) (xy 107.95 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "d99b4a01-a59a-4a5f-9ace-1b1b39cba00e")
+	)
+	(wire
+		(pts
+			(xy 133.35 68.58) (xy 146.05 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "dabb306d-b050-4d4b-8a4d-efa82167220e")
+	)
+	(wire
+		(pts
+			(xy 99.06 166.37) (xy 97.79 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc46f6fe-8494-4e0d-a4ba-83a01dab584e")
+	)
+	(wire
+		(pts
+			(xy 95.25 137.16) (xy 107.95 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "ddda6d8b-fac8-412d-90ea-9df39efe0a28")
+	)
+	(bus
+		(pts
+			(xy 46.99 101.6) (xy 46.99 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de3ec9fc-99ae-45b5-8171-d5ea8e80c380")
+	)
+	(wire
+		(pts
+			(xy 113.03 158.75) (xy 116.84 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dee1aa0f-353d-4f99-965d-b5bc1a068a54")
+	)
+	(wire
+		(pts
+			(xy 133.35 71.12) (xy 146.05 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "df19790a-32a0-4fb8-95af-fc06df689199")
+	)
+	(wire
+		(pts
+			(xy 134.62 92.71) (xy 132.08 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df86fc7c-c4df-4ceb-9726-dadbd03ff858")
+	)
+	(wire
+		(pts
+			(xy 139.7 24.13) (xy 140.97 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e131002c-0e4a-45dc-8026-a9269fdde324")
+	)
+	(bus
+		(pts
+			(xy 209.55 137.16) (xy 209.55 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e13f7888-1ca6-4502-8b02-28235c238bea")
+	)
+	(polyline
+		(pts
+			(xy 119.38 44.45) (xy 119.38 58.42)
+		)
+		(stroke
+			(width 0)
+			(type dash)
+			(color 0 0 0 1)
+		)
+		(uuid "e22121cf-c87c-46b5-a9ec-8de7acdb5f6a")
+	)
+	(wire
+		(pts
+			(xy 109.22 52.07) (xy 97.79 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e332cc82-f995-45d7-a0a6-38d55bdca353")
+	)
+	(polyline
+		(pts
+			(xy 121.92 12.7) (xy 121.92 29.21)
+		)
+		(stroke
+			(width 0)
+			(type dash)
+			(color 0 0 0 1)
+		)
+		(uuid "e813e1a4-3034-4d59-b156-0c23e0260cec")
+	)
+	(wire
+		(pts
+			(xy 49.53 93.98) (xy 60.96 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "e894c69e-9b6c-4960-a185-cf1eb972e24b")
+	)
+	(wire
+		(pts
+			(xy 49.53 111.76) (xy 60.96 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "eb68c2ed-b5bf-41ba-acb1-2f3e7889abb4")
+	)
+	(wire
+		(pts
+			(xy 139.7 186.69) (xy 133.35 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ebc76b91-4f75-4a26-9f02-272c68470c98")
+	)
+	(wire
+		(pts
+			(xy 212.09 111.76) (xy 223.52 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "ed194ee3-f1e5-42bb-a942-4eef4eca4161")
+	)
+	(wire
+		(pts
+			(xy 132.08 92.71) (xy 132.08 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee09986c-e9e1-444b-9a21-0292e91e4c76")
+	)
+	(bus
+		(pts
+			(xy 46.99 114.3) (xy 46.99 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f027491f-48bc-4a7e-bf9f-9face7d147a5")
+	)
+	(wire
+		(pts
+			(xy 113.03 121.92) (xy 116.84 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0757edf-203a-44de-a79a-2a3ed8f2d591")
+	)
+	(wire
+		(pts
+			(xy 128.27 85.09) (xy 124.46 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f14777f1-152d-47e6-a706-333ac8152441")
+	)
+	(bus
+		(pts
+			(xy 209.55 114.3) (xy 209.55 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f29e5700-2f18-45eb-a452-d4180adad70a")
+	)
+	(bus
+		(pts
+			(xy 209.55 106.68) (xy 209.55 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f49023b4-2691-4f4b-89ca-5623345377bf")
+	)
+	(wire
+		(pts
+			(xy 116.84 52.07) (xy 109.22 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4c596c8-41c0-4410-b063-5a374c3f7c79")
+	)
+	(wire
+		(pts
+			(xy 132.08 129.54) (xy 132.08 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5d8e3d1-c9cb-4fa2-8de4-22bef96f0f7f")
+	)
+	(wire
+		(pts
+			(xy 128.27 158.75) (xy 124.46 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f62bb7a3-bbd6-49cb-bac8-0ce01ec1ee7e")
+	)
+	(wire
+		(pts
+			(xy 95.25 142.24) (xy 107.95 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "f6c6e460-29a5-4973-a8fb-7c644c5491eb")
+	)
+	(wire
+		(pts
+			(xy 124.46 85.09) (xy 124.46 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fbd4ddd1-ffb6-4b33-92f1-05476ee3e532")
+	)
+	(wire
+		(pts
+			(xy 113.03 195.58) (xy 116.84 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fce99786-15f8-473e-9db0-eb22cfacf1c1")
+	)
+	(wire
+		(pts
+			(xy 99.06 55.88) (xy 97.79 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd4dc5aa-a907-414d-a87d-1e4029fbf7e7")
+	)
+	(wire
+		(pts
+			(xy 128.27 121.92) (xy 124.46 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd7f1d41-1154-4dbc-a2fc-9c64dcffac6a")
+	)
+	(wire
+		(pts
+			(xy 95.25 107.95) (xy 107.95 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 0 194 1)
+		)
+		(uuid "fd9b3295-602f-4b3b-a421-ef59d0fdc5be")
+	)
+	(bus
+		(pts
+			(xy 46.99 104.14) (xy 46.99 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe353cd2-d667-47f7-b0c1-978a1f684ad0")
+	)
+	(wire
+		(pts
+			(xy 134.62 166.37) (xy 132.08 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff82e476-d266-4e13-82f0-9cfc4a6bf9b2")
+	)
+	(bus
+		(pts
+			(xy 209.55 124.46) (xy 209.55 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ffb4ae40-fa9b-4fc1-95d3-4d91469fb4e0")
+	)
+	(label "iso.LOCK1"
+		(at 146.05 137.16 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "01c0c0a0-155d-4ded-b8c1-fb5295eb1ee7")
+	)
+	(label "local.RST5"
+		(at 95.25 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "01ca4126-80d6-4dd1-88f5-27201c08818b")
+	)
+	(label "iso.INS1"
+		(at 146.05 173.99 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "06d45b41-eab0-4408-a5f9-b9b5754110c7")
+	)
+	(label "iso.INS2"
+		(at 223.52 111.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0ca0eb9b-6572-44fc-bba2-074d930e5444")
+	)
+	(label "local.LOCK2"
+		(at 95.25 139.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0df5101a-0644-4c66-b1d8-77da06e83d03")
+	)
+	(label "iso.RST1"
+		(at 146.05 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "102ee6f3-6b42-4458-b9ee-d6977a2f009a")
+	)
+	(label "iso.LOCK5"
+		(at 223.52 139.7 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "116d2bd7-3c2b-4fde-aff8-dfce2ca61f81")
+	)
+	(label "iso.EN2"
+		(at 146.05 102.87 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "12f9c037-32e9-4fc4-be20-46711fa56589")
+	)
+	(label "iso.INS5"
+		(at 146.05 184.15 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1333b944-4dc1-4e61-8f7d-6ae9f9243575")
+	)
+	(label "local.INS5"
+		(at 95.25 184.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "138bd00a-04d7-4c5b-ba43-01e39121d329")
+	)
+	(label "local.LOCK2"
+		(at 60.96 109.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "14c0bd48-b3a1-4d95-b05f-719fa05d77d0")
+	)
+	(label "local.RST3"
+		(at 95.25 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "151d8e09-6561-4be0-86f1-3e80ce39e82b")
+	)
+	(label "iso.INS3"
+		(at 223.52 121.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "153979ac-9e9b-4ae7-bab6-f916843a99ed")
+	)
+	(label "iso.LOCK4"
+		(at 146.05 144.78 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "21c297e5-38d8-4750-83f2-9d79be773e21")
+	)
+	(label "iso.RST4"
+		(at 146.05 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "264913cb-2e56-4eb4-88f2-1620d7318b36")
+	)
+	(label "iso.INS2"
+		(at 146.05 176.53 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "27920ee7-e5d0-4142-ba53-8309109cd5b6")
+	)
+	(label "iso.EN5"
+		(at 223.52 134.62 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "279f3aa6-6b7d-45fc-a104-0982a23f2c10")
+	)
+	(label "iso.EN4"
+		(at 223.52 124.46 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "283556c0-9635-42b9-a0ea-f49cf9f2dda6")
+	)
+	(label "iso.RST4"
+		(at 223.52 127 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "32e1ba59-8a59-446a-a762-26b0bfefe043")
+	)
+	(label "local.RST5"
+		(at 60.96 137.16 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "34ac8c6e-6994-4f15-8f85-ac4c2c7fabb4")
+	)
+	(label "iso.EN1"
+		(at 223.52 93.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "359f11ad-e42d-4cd1-b29b-89c4de5ea145")
+	)
+	(label "local.LOCK5"
+		(at 60.96 139.7 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3e341ce9-55f8-4cc1-84e8-f451fcccc81b")
+	)
+	(label "local.LOCK1"
+		(at 95.25 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4342c7ba-155b-4031-952f-30b359572d35")
+	)
+	(label "iso.RST5"
+		(at 223.52 137.16 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "46fe78cc-c691-4113-8f0e-73bf643eb68c")
+	)
+	(label "iso.INS4"
+		(at 146.05 181.61 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4a9e232a-85ea-4a30-b86d-10eb0f7f9757")
+	)
+	(label "local.INS3"
+		(at 60.96 121.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4d2200bb-0585-4f73-bd21-d488a8676d49")
+	)
+	(label "iso.RST3"
+		(at 223.52 116.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4d600c5c-37b2-452e-a1f8-7debd1a22cc0")
+	)
+	(label "local.LOCK5"
+		(at 95.25 147.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "512853d8-8c94-41e5-8058-84126a4b28f3")
+	)
+	(label "iso.LOCK3"
+		(at 146.05 142.24 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "550679f8-d278-40a5-a5f8-aa977ec57182")
+	)
+	(label "local.RST1"
+		(at 60.96 96.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5bed2a92-5ba7-4245-af5e-2c3a18e2ab71")
+	)
+	(label "local.EN3"
+		(at 95.25 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5c005909-6ddc-4037-8e7b-3795322ae780")
+	)
+	(label "iso.RST3"
+		(at 146.05 68.58 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "60d79c16-1cd4-416d-84eb-816c0ce3bfac")
+	)
+	(label "iso.INS1"
+		(at 223.52 101.6 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "628b508e-a068-4a7c-9d0f-fddade7cfcd5")
+	)
+	(label "local.EN5"
+		(at 60.96 134.62 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "63285d35-8fd5-457b-8913-6429661f86c3")
+	)
+	(label "iso.LOCK2"
+		(at 223.52 109.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6512db53-3fc3-4b2c-a5e8-1de6684b1972")
+	)
+	(label "local.EN2"
+		(at 95.25 102.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6519fd36-4297-45bc-a128-0f92c22423ef")
+	)
+	(label "local.INS3"
+		(at 95.25 179.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "683cb0dc-da13-464c-84c8-e5416c041028")
+	)
+	(label "local.LOCK3"
+		(at 60.96 119.38 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "69591758-9906-4719-a4f4-f1653bb967cb")
+	)
+	(label "local.RST1"
+		(at 95.25 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "69eb6d1f-22f2-46e5-9174-b0943dad25a6")
+	)
+	(label "local.INS4"
+		(at 60.96 132.08 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6e5fb915-6c60-4f9d-a962-11c887d0fba2")
+	)
+	(label "iso.INS5"
+		(at 223.52 142.24 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6e978379-4fd5-45bf-91dc-4bfd87191f93")
+	)
+	(label "local.RST2"
+		(at 60.96 106.68 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "71d7a455-02ce-4005-8806-ca8edaaa76a9")
+	)
+	(label "local.EN5"
+		(at 95.25 110.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7262da75-20f4-4ef1-8676-65e869a345ba")
+	)
+	(label "local.EN3"
+		(at 60.96 114.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "78376f74-b4e6-4729-8b87-cae02372e5ae")
+	)
+	(label "iso.EN3"
+		(at 223.52 114.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7c105169-63ba-4dc1-b2d7-7e710d152743")
+	)
+	(label "iso.EN4"
+		(at 146.05 107.95 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7f5e1044-1473-4c5d-982e-08d105cfdd4f")
+	)
+	(label "local.INS4"
+		(at 95.25 181.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "819f81b5-cf8b-4596-ae4e-cd9a14fe85da")
+	)
+	(label "iso.EN2"
+		(at 223.52 104.14 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8320810c-f5b7-4caa-b41c-4b836687d4f9")
+	)
+	(label "local.RST4"
+		(at 95.25 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8438ff09-0aff-4aaa-87d0-12788daf9cdd")
+	)
+	(label "local.LOCK4"
+		(at 95.25 144.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "84a4805a-fa06-405f-a619-d93100622d9a")
+	)
+	(label "local.EN1"
+		(at 60.96 93.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "87655738-0b8c-4b2d-9e9d-ddcb05ab77c2")
+	)
+	(label "local.INS2"
+		(at 95.25 176.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "99641973-fa4b-4629-ba75-462f191e599c")
+	)
+	(label "iso.RST5"
+		(at 146.05 73.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "996a16a7-7fb0-4ba2-b5cb-ac2dd51116e8")
+	)
+	(label "local.EN1"
+		(at 95.25 100.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9982263a-b07f-4db2-a482-0d3f006d7e95")
+	)
+	(label "iso.RST2"
+		(at 146.05 66.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a6082716-2ae9-4107-adec-505a4e5ce874")
+	)
+	(label "local.RST3"
+		(at 60.96 116.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "aaa2c3af-b396-43d9-b21e-4d0d20cb2ffe")
+	)
+	(label "iso.LOCK2"
+		(at 146.05 139.7 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b1492aaa-76c3-469e-a345-5fba5d6ddd46")
+	)
+	(label "iso.INS4"
+		(at 223.52 132.08 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b2b0efe0-0379-4c9e-883e-2815cd216778")
+	)
+	(label "iso.LOCK4"
+		(at 223.52 129.54 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b67bdb88-6f44-4296-b71b-b319e06bb1b7")
+	)
+	(label "iso.EN5"
+		(at 146.05 110.49 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b851aeb9-7f51-41d8-a7be-3f550bbf77f8")
+	)
+	(label "local.RST4"
+		(at 60.96 127 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b9c1de45-f876-45ee-bcd2-1dd09a75ff24")
+	)
+	(label "iso.INS3"
+		(at 146.05 179.07 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "badfb8f0-9f8c-467c-9d50-c8d0dc996f7e")
+	)
+	(label "local.INS1"
+		(at 60.96 101.6 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "bc2c8b4a-d3d2-44ad-b53f-ca1aa5e2902f")
+	)
+	(label "iso.LOCK1"
+		(at 223.52 99.06 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "bd9ba844-6c59-4947-9c82-96e7bb80b5fb")
+	)
+	(label "iso.RST2"
+		(at 223.52 106.68 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "bdda19ae-4acd-4b9c-820a-a190f0dc5f9b")
+	)
+	(label "local.EN4"
+		(at 95.25 107.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c5e039d4-4de5-47f4-b6c8-55dd88ccdafe")
+	)
+	(label "iso.EN1"
+		(at 146.05 100.33 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c6ab8f0a-9e25-454b-970e-204f59605000")
+	)
+	(label "local.EN4"
+		(at 60.96 124.46 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ca9977a0-5f31-4db7-b8e7-cae23948f24d")
+	)
+	(label "local.INS2"
+		(at 60.96 111.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cfcabdd8-ee02-45a3-babb-207f02d706ce")
+	)
+	(label "local.INS5"
+		(at 60.96 142.24 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d23f43b5-c92c-48b8-8311-78c05530b2f9")
+	)
+	(label "iso.RST1"
+		(at 223.52 96.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d6398a90-308b-47fe-9be9-73077b069317")
+	)
+	(label "iso.LOCK5"
+		(at 146.05 147.32 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d704e194-98f0-48c7-b125-63f01d0442d5")
+	)
+	(label "iso.LOCK3"
+		(at 223.52 119.38 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "de13d84a-e2ed-4bab-bc83-171b7cfeb71b")
+	)
+	(label "local.LOCK4"
+		(at 60.96 129.54 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "de3392cc-1ec0-436f-9c40-8e2596cf03e2")
+	)
+	(label "iso.EN3"
+		(at 146.05 105.41 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "dff07dce-ef6a-409b-8c2d-debb97c3296f")
+	)
+	(label "local.LOCK3"
+		(at 95.25 142.24 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e2edb932-7d7a-4592-90c6-ba0e0f1ac133")
+	)
+	(label "local.INS1"
+		(at 95.25 173.99 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ed1ee97c-5e88-4a52-91ee-cb9749df2bdb")
+	)
+	(label "local.RST2"
+		(at 95.25 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ee9b6707-7302-4537-87c8-c73c459c18b3")
+	)
+	(label "local.LOCK1"
+		(at 60.96 99.06 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f997a1db-0b79-4ff7-9d7f-33a2434412d7")
+	)
+	(label "local.EN2"
+		(at 60.96 104.14 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "fe92cfbe-b720-409d-b429-bd15c54f18e9")
+	)
+	(hierarchical_label "MASTER_RX"
+		(shape output)
+		(at 102.87 34.29 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 255 1)
+			)
+			(justify right)
+		)
+		(uuid "055bfac5-78a6-448c-9f22-f9443e2932bb")
+	)
+	(hierarchical_label "SLAVE_TX"
+		(shape input)
+		(at 138.43 34.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 255 1)
+			)
+			(justify left)
+		)
+		(uuid "4a33a260-d42c-4376-999b-7bd8ab1007f0")
+	)
+	(hierarchical_label "SLAVE_RX"
+		(shape output)
+		(at 138.43 39.37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 255 1)
+			)
+			(justify left)
+		)
+		(uuid "8e0214ad-e7ac-4daa-9fa9-a921c1034f3c")
+	)
+	(hierarchical_label "iso{MASTER}"
+		(shape bidirectional)
+		(at 207.01 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 153 0 1)
+			)
+			(justify right)
+		)
+		(uuid "99aee590-d33d-4544-90f1-9c3265212359")
+	)
+	(hierarchical_label "MASTER_TX"
+		(shape input)
+		(at 102.87 39.37 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 255 1)
+			)
+			(justify right)
+		)
+		(uuid "afe2ab3b-3db0-462b-839d-79c05b06b0bd")
+	)
+	(hierarchical_label "local{MASTER}"
+		(shape bidirectional)
+		(at 44.45 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 153 0 1)
+			)
+			(justify right)
+		)
+		(uuid "eab922c7-4db8-46b8-a5b5-7cb4c1552516")
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 127 17.78 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "04ef425e-9b4b-4e0b-a6c1-d0e1ae39ee6f")
+		(property "Reference" "#PWR028"
+			(at 127 21.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "iso_+3V3"
+			(at 127 13.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 127 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 127 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "16bedfcb-4944-4d11-a4ca-c5fb051a7944")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "#PWR028")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDD")
+		(at 43.18 54.61 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "04f54cd5-bdb6-4e83-b66f-1e7c2c4ab21f")
+		(property "Reference" "#PWR010"
+			(at 43.18 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 45.085 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 43.18 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 43.18 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "631c6ac5-7ef5-47e5-9cf7-30d25c34cd30")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 58.42 49.53 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "082f3a08-0c6a-4c1b-83d4-a4996eb4a081")
+		(property "Reference" "C2"
+			(at 62.23 48.2599 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10u"
+			(at 62.23 50.7999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 59.3852 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 58.42 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 58.42 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "63369bd2-cfea-4aa6-933b-48547c869af7")
+		)
+		(pin "2"
+			(uuid "95c04b0e-2004-4027-bac7-d663e7fb91ca")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 128.27 195.58 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0d137c58-f7ef-4e71-9afd-bc26802d6ec5")
+		(property "Reference" "#PWR033"
+			(at 134.62 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "iso_GND"
+			(at 135.255 195.58 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 128.27 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 128.27 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 128.27 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "496a21d6-e43c-4480-b667-d145d9c979e9")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "#PWR033")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 143.51 52.07 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "11ba801f-4959-4109-877b-c444184c9b46")
+		(property "Reference" "#PWR035"
+			(at 139.7 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "iso_+3V3"
+			(at 151.13 52.07 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 143.51 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 143.51 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "575182ba-a572-4515-a6ad-52167833917d")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "#PWR035")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 128.27 48.26 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1228b6c3-0d8a-4bb7-a480-3b30910d62c9")
+		(property "Reference" "#PWR029"
+			(at 134.62 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "iso_GND"
+			(at 135.255 48.26 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 128.27 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 128.27 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 128.27 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c1b9a681-9959-4d1d-b181-4ee743f843cd")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "#PWR029")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDD")
+		(at 58.42 54.61 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "162e1b61-5b96-433c-a904-cd6f5ad29ccb")
+		(property "Reference" "#PWR012"
+			(at 58.42 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 60.325 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 58.42 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 58.42 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "abfee394-785c-4ed8-a560-0d7eaaa00ea8")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ISO6721BDR:ISO6721BDR")
+		(at 120.65 36.83 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "18b6a6a6-e88e-4574-b063-e73c04ddb694")
+		(property "Reference" "U3"
+			(at 132.715 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ISO6721BDR"
+			(at 137.16 43.815 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+			(at 120.65 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/iso6721.pdf?ts=1760774855115&ref_url=https%253A%252F%252Fnl.mouser.com%252F"
+			(at 109.22 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Dual-channel digital isolator,1.8 to 5V, 150Mbs, 3kV"
+			(at 120.65 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "cad7b598-932b-4b54-9df7-112278da8e3e")
+		)
+		(pin "1"
+			(uuid "89b0b1a6-d805-4d88-8d28-508b1122b90c")
+		)
+		(pin "3"
+			(uuid "d554cae9-8779-440b-b8b2-1642eca3c2d8")
+		)
+		(pin "4"
+			(uuid "d6033a3f-0868-4d09-a04a-1654da65fd29")
+		)
+		(pin "8"
+			(uuid "6317b533-9fe7-4ad4-8175-e22099963f83")
+		)
+		(pin "5"
+			(uuid "26aa9f26-7f87-467f-9e9c-dadbae2d014b")
+		)
+		(pin "7"
+			(uuid "a7bd6619-b7f7-4ec6-a6fe-7aad901e075e")
+		)
+		(pin "6"
+			(uuid "42b6e768-18a3-4e14-b20f-343d3199ae7b")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ISO6760FDWR:ISO6760FDWR")
+		(at 110.49 95.25 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1e51d495-32c8-4c91-8ae6-a269993895c5")
+		(property "Reference" "U2"
+			(at 131.445 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "ISO6760FDWR"
+			(at 131.445 117.475 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "ISO6760FDWR:ISO6760FDWR"
+			(at 108.458 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/iso6761.pdf"
+			(at 134.62 290.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "Digital Isolators General purpose, 50-Mbps, six-channel (6/0) digital isolator"
+			(at 122.174 132.842 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "2.65"
+			(at 134.62 490.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "595-ISO6760FDWR"
+			(at 134.62 590.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/ISO6760FDWR?qs=Rp5uXu7WBW%252BSQQPdSQAu8A%3D%3D"
+			(at 134.62 690.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Texas Instruments"
+			(at 134.62 790.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "ISO6760FDWR"
+			(at 134.62 890.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "0673eddb-3ec2-4486-8a65-2527cb79120e")
+		)
+		(pin "3"
+			(uuid "7f1b0462-a499-447c-b5f6-a6ba2807a655")
+		)
+		(pin "1"
+			(uuid "cc85fb17-457e-4363-a5c0-feeb023e9cf1")
+		)
+		(pin "16"
+			(uuid "50b53e51-7d5c-4f16-8119-527c575e78a6")
+		)
+		(pin "13"
+			(uuid "a5ccd817-75a1-46aa-9970-c331461f14ec")
+		)
+		(pin "11"
+			(uuid "fd38b3c7-45f5-4f95-ba81-cc0c045528ff")
+		)
+		(pin "5"
+			(uuid "9818b797-8367-474a-ade5-87f31f50ff72")
+		)
+		(pin "9"
+			(uuid "e442415f-3cd1-414e-a7dc-aa001e21bbc3")
+		)
+		(pin "6"
+			(uuid "1afed4c9-ec04-4786-9572-ec8a7ef83124")
+		)
+		(pin "15"
+			(uuid "1725bfcf-1557-49dc-946c-53d17e02b28f")
+		)
+		(pin "14"
+			(uuid "1a0642e4-c49a-4096-9d79-12541f3aad18")
+		)
+		(pin "12"
+			(uuid "8ea65d42-ec9a-43de-b900-f28c8e395a18")
+		)
+		(pin "10"
+			(uuid "b36fdff1-85a0-40ca-96e7-388986c91758")
+		)
+		(pin "7"
+			(uuid "6f5f4105-422e-4c48-a937-ced22ce93bc5")
+		)
+		(pin "8"
+			(uuid "340aa176-9dbc-4982-80a1-c967e195f33b")
+		)
+		(pin "4"
+			(uuid "c16b9ec4-4854-4adf-8c0b-e8ea0d137298")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 43.18 44.45 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2157ab29-1d92-4015-9c68-2a66ce0e7ecd")
+		(property "Reference" "#PWR09"
+			(at 43.18 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 43.18 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 43.18 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 43.18 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9e6fa380-4e4b-4348-827a-c5267154f802")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 219.71 50.8 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "26790a6a-a393-49da-a52e-cf18ad3b0e75")
+		(property "Reference" "C14"
+			(at 223.52 49.5299 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10u"
+			(at 223.52 52.0699 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 220.6752 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 219.71 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 219.71 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "bdf9297e-2b70-4031-8e07-9454761ddedb")
+		)
+		(pin "2"
+			(uuid "fae1fa05-c5f8-4c1e-9045-d78a83fdb132")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "C14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 105.41 24.13 270)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2e70a2e6-6671-4d0c-a7fb-a71fc1547c63")
+		(property "Reference" "C7"
+			(at 103.505 18.415 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 102.87 20.32 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 101.6 23.1648 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 105.41 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 105.41 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "aff7fa4d-4c05-49ca-a031-394364934e0b")
+		)
+		(pin "2"
+			(uuid "46ecdcbd-51aa-4e86-97f9-cdd7679e3dc5")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDD")
+		(at 97.79 92.71 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2f5e45fe-f4ea-4b82-b1fe-f7e43730c33e")
+		(property "Reference" "#PWR016"
+			(at 91.44 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 95.25 92.71 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 97.79 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 97.79 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 97.79 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1d0eaab0-6fc7-4ff6-83fe-929af3b572ae")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 102.87 55.88 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "305dfc96-37aa-4032-b508-fbd7566e710e")
+		(property "Reference" "C3"
+			(at 103.505 59.69 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 97.79 59.69 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 99.06 56.8452 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 102.87 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 102.87 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "461a17aa-f2ba-44a2-88e8-cfdf7e9fab86")
+		)
+		(pin "2"
+			(uuid "9a23574a-d6af-4788-925e-8f54f0764b66")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 219.71 55.88 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "32a20d53-4298-4d75-90a3-16ff0420f493")
+		(property "Reference" "#PWR046"
+			(at 219.71 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "iso_GND"
+			(at 219.71 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 219.71 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 219.71 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 219.71 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1c62437b-4503-44a8-9c35-dba936bd0505")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "#PWR046")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 97.79 125.73 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3435b435-6864-4c5a-a192-cde0bdae7b76")
+		(property "Reference" "#PWR017"
+			(at 101.6 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 92.075 125.73 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 97.79 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 97.79 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 97.79 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7d8ebe4e-88ce-4f05-b8ca-9822814afdb3")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "#PWR017")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 143.51 162.56 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "359780b8-d4a4-41e6-ab25-c709575de54a")
+		(property "Reference" "#PWR041"
+			(at 139.7 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "iso_+3V3"
+			(at 151.13 162.56 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 143.51 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 143.51 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "40b4efd8-8150-40db-9d6f-0b1232f57192")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "#PWR041")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 58.42 44.45 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "36aab158-aea8-4aac-992a-b2c7aff458c8")
+		(property "Reference" "#PWR011"
+			(at 58.42 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 58.42 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 58.42 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 58.42 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "bd5fd0db-ba59-48dc-802b-437a49d0fb2e")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDD")
+		(at 100.33 24.13 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "38e95690-fe7b-483b-9b19-62e875d0e932")
+		(property "Reference" "#PWR021"
+			(at 93.98 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 97.79 24.13 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 100.33 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 100.33 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 100.33 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "619eeecf-1ff8-4b3c-9a3e-67746fe50c5a")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "#PWR021")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ISO6760FDWR:ISO6760FDWR")
+		(at 130.81 168.91 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "39e8de72-916b-4cac-8ff1-e22ae2ef1aeb")
+		(property "Reference" "U5"
+			(at 135.255 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "ISO6760FDWR"
+			(at 144.78 191.135 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "ISO6760FDWR:ISO6760FDWR"
+			(at 132.842 208.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/iso6761.pdf"
+			(at 106.68 363.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "Digital Isolators General purpose, 50-Mbps, six-channel (6/0) digital isolator"
+			(at 119.126 206.502 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "2.65"
+			(at 106.68 563.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "595-ISO6760FDWR"
+			(at 106.68 663.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/ISO6760FDWR?qs=Rp5uXu7WBW%252BSQQPdSQAu8A%3D%3D"
+			(at 106.68 763.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Texas Instruments"
+			(at 106.68 863.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "ISO6760FDWR"
+			(at 106.68 963.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "ac571f1f-fa3a-41fb-aac3-94aeba30ec46")
+		)
+		(pin "3"
+			(uuid "3962ad28-330e-4a3b-ab88-53fbc8c1d976")
+		)
+		(pin "1"
+			(uuid "b6439351-439a-4763-b6be-ec9f99191a08")
+		)
+		(pin "16"
+			(uuid "39a7eb94-84ee-48d6-a78d-3599163d887f")
+		)
+		(pin "13"
+			(uuid "ca3f67a5-db68-40b4-a6a9-495227280957")
+		)
+		(pin "11"
+			(uuid "50bde8c8-fefd-406f-975a-5fd37f142572")
+		)
+		(pin "5"
+			(uuid "59092b8e-4fc0-4434-b35f-89a2b4fa87d6")
+		)
+		(pin "9"
+			(uuid "dcc14cae-6abb-460e-bba8-571281fb0f31")
+		)
+		(pin "6"
+			(uuid "2021be9a-c97f-492c-bb8e-6967c1553fd7")
+		)
+		(pin "15"
+			(uuid "73cbb95f-91cd-4889-b2c9-56ec8d17887c")
+		)
+		(pin "14"
+			(uuid "1ec1141c-fe82-4f17-ba38-94708467337a")
+		)
+		(pin "12"
+			(uuid "11df90cc-985d-4889-bea9-f935c905e77b")
+		)
+		(pin "10"
+			(uuid "cba00f44-363b-46eb-946f-060bc006ed06")
+		)
+		(pin "7"
+			(uuid "e66e532c-a9f0-44bf-8623-00f73b9fdd12")
+		)
+		(pin "8"
+			(uuid "160a0d8d-5263-4dc2-8a03-ada04492a9d0")
+		)
+		(pin "4"
+			(uuid "1fbeac28-effd-45a3-b9b9-eea5093be413")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 143.51 92.71 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "583b4bce-21ee-41f3-80c3-5ae4950da0eb")
+		(property "Reference" "#PWR038"
+			(at 149.86 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "iso_GND"
+			(at 150.495 92.71 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 143.51 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 143.51 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6038401b-469d-4327-a942-190c161be15a")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "#PWR038")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 101.6 76.2 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "5b3e890e-931e-41de-b207-09cca674a313")
+		(property "Reference" "TP15"
+			(at 96.52 76.2 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 93.98 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 101.6 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 101.6 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 101.6 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "05c9670e-1063-467d-be14-70980d37f055")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "TP15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 101.6 113.03 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "5bfbe1ae-9da2-4bcf-ac10-661610ce3841")
+		(property "Reference" "TP16"
+			(at 96.52 113.03 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 93.98 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 101.6 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 101.6 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 101.6 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8b82cc4b-c694-4974-a2aa-3b4905baa478")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "TP16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 143.51 125.73 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "657c2c77-db3f-4999-82cc-3c373297b577")
+		(property "Reference" "#PWR039"
+			(at 139.7 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "iso_+3V3"
+			(at 151.13 125.73 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 143.51 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 143.51 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ccc7ba1b-9035-4a6a-afbe-5bd45afd0f37")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "#PWR039")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDD")
+		(at 113.03 48.26 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "759cd69d-a978-4ada-80f7-2450f770325d")
+		(property "Reference" "#PWR022"
+			(at 106.68 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 110.49 48.26 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 113.03 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 113.03 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 113.03 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "129eff48-6078-4657-ae10-5ec0afcd06be")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 139.7 113.03 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "76d4c26e-b134-4823-87f2-2d126f90c0ed")
+		(property "Reference" "TP20"
+			(at 144.78 113.03 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 147.32 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 139.7 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 139.7 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 139.7 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "117677db-f4dc-4cf9-ad75-6209985c76bb")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "TP20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 102.87 166.37 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7edbb881-38ae-4adf-86cd-1d2a9c189d20")
+		(property "Reference" "C6"
+			(at 103.505 170.18 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 97.79 170.18 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 99.06 167.3352 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 102.87 166.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 102.87 166.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "73ff4583-917b-4e33-840d-6fc51cd95e3e")
+		)
+		(pin "2"
+			(uuid "4b9a27c7-e5cb-4127-99c1-c142a3543487")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDD")
+		(at 113.03 121.92 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "80dd20ad-3a25-43a3-a774-f573a552d8a4")
+		(property "Reference" "#PWR024"
+			(at 106.68 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 110.49 121.92 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 113.03 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 113.03 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 113.03 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b0907f61-8755-4aa2-a70c-23b4eeb8caf5")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "#PWR024")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ISO6760FDWR:ISO6760FDWR")
+		(at 130.81 132.08 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "85f31062-4b4b-4307-92b0-82db4be6055f")
+		(property "Reference" "U4"
+			(at 134.62 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "ISO6760FDWR"
+			(at 144.78 154.305 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "ISO6760FDWR:ISO6760FDWR"
+			(at 132.842 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/iso6761.pdf"
+			(at 106.68 327 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "Digital Isolators General purpose, 50-Mbps, six-channel (6/0) digital isolator"
+			(at 119.126 169.672 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "2.65"
+			(at 106.68 527 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "595-ISO6760FDWR"
+			(at 106.68 627 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/ISO6760FDWR?qs=Rp5uXu7WBW%252BSQQPdSQAu8A%3D%3D"
+			(at 106.68 727 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Texas Instruments"
+			(at 106.68 827 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "ISO6760FDWR"
+			(at 106.68 927 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "425152c4-dbb9-4d03-a75b-9838199a2532")
+		)
+		(pin "3"
+			(uuid "cae42713-9b69-49ad-884b-d761fb2a0d6d")
+		)
+		(pin "1"
+			(uuid "0b40460d-41f6-4d3e-9759-bd6ec00b9066")
+		)
+		(pin "16"
+			(uuid "46b3bb30-b231-42fd-bd7c-20f715c88e27")
+		)
+		(pin "13"
+			(uuid "ac761731-6790-4493-b900-f0cd4ac0448a")
+		)
+		(pin "11"
+			(uuid "2ccd5318-5ca8-4cd5-a0f1-4d35f2522a76")
+		)
+		(pin "5"
+			(uuid "d34f33f0-68cb-475a-bc57-2a5776739bf2")
+		)
+		(pin "9"
+			(uuid "65a5a011-9ab4-417f-8e8d-ee32f7da6d0e")
+		)
+		(pin "6"
+			(uuid "f79b6504-73ac-4be5-a339-a78937efe879")
+		)
+		(pin "15"
+			(uuid "83e32c0c-0ed5-4ca3-be16-321baedb21f8")
+		)
+		(pin "14"
+			(uuid "6992b362-e2f0-4eac-95e3-07272c5ef2eb")
+		)
+		(pin "12"
+			(uuid "8f34357a-9304-4704-8607-f999ac1635e4")
+		)
+		(pin "10"
+			(uuid "6257b890-1324-45eb-949f-64e806b72e16")
+		)
+		(pin "7"
+			(uuid "c2f21b73-760f-4a4d-98ba-df045b69d75c")
+		)
+		(pin "8"
+			(uuid "8f31f302-d469-4094-a062-c0cd5440e7dc")
+		)
+		(pin "4"
+			(uuid "0a581401-74f7-4dbe-b533-c3c54f92ffdd")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "U4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 143.51 129.54 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "89b08d62-e045-45f0-bc05-5e5b8f0f22b4")
+		(property "Reference" "#PWR040"
+			(at 149.86 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "iso_GND"
+			(at 150.495 129.54 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 143.51 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 143.51 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6572b968-3753-4ee4-8b72-9c7156a3ac15")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "#PWR040")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDD")
+		(at 97.79 55.88 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8b44d876-f374-492d-9854-37fe6cccede9")
+		(property "Reference" "#PWR014"
+			(at 91.44 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 95.25 55.88 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 97.79 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 97.79 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 97.79 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "978937a2-2247-4cee-b5e2-97e47fe27725")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "#PWR014")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 128.27 121.92 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8c3639c4-880d-4d28-a46c-466ba41cbbc2")
+		(property "Reference" "#PWR031"
+			(at 134.62 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "iso_GND"
+			(at 135.255 121.92 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 128.27 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 128.27 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 128.27 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "be696275-bcd9-4519-9f99-d36460f02825")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "#PWR031")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 139.7 149.86 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "91b2e7ab-056c-410e-9b29-d3ac9b72b762")
+		(property "Reference" "TP21"
+			(at 144.78 149.86 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 147.32 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 139.7 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 139.7 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 139.7 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "bfd4a61a-b68e-45fa-aa92-9f95ad8d4446")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "TP21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 138.43 129.54 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "964f3da4-16b5-4c40-a78b-8d821c1682af")
+		(property "Reference" "C11"
+			(at 137.795 133.35 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 143.51 133.35 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 142.24 130.5052 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 138.43 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 138.43 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4fad6f91-9034-44e6-a00e-0e56d3f9e3d3")
+		)
+		(pin "2"
+			(uuid "e7f209ce-9fb8-47c0-bd89-6fad457ee1f1")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "C11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 43.18 49.53 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9c65ee5d-d55b-447a-8ab3-f27fca3a2a70")
+		(property "Reference" "C1"
+			(at 46.99 48.2599 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10u"
+			(at 46.99 50.7999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 44.1452 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 43.18 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 43.18 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5bbd8f4a-ee41-491e-b78f-59df611d7404")
+		)
+		(pin "2"
+			(uuid "f8668a82-b72e-48f5-8cb7-a94761afb206")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 128.27 158.75 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9e19e41f-7e8c-4ec6-8ec2-adcfba959cc8")
+		(property "Reference" "#PWR032"
+			(at 134.62 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "iso_GND"
+			(at 135.255 158.75 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 128.27 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 128.27 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 128.27 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c3f02600-fc17-411f-a76b-d653519c4fa1")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "#PWR032")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 143.51 166.37 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9e8b9269-ea52-40c4-b9dd-12338cb337d4")
+		(property "Reference" "#PWR042"
+			(at 149.86 166.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "iso_GND"
+			(at 150.495 166.37 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 143.51 166.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 166.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 143.51 166.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7e43b3d1-8d65-43e3-b633-aa9107c5e10b")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "#PWR042")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDD")
+		(at 97.79 166.37 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9e96812c-803c-4264-8882-816b2f46ad13")
+		(property "Reference" "#PWR020"
+			(at 91.44 166.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 95.25 166.37 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 97.79 166.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 97.79 166.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 97.79 166.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e514514d-b3cc-45cc-98ed-de508c1c72c7")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "#PWR020")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDD")
+		(at 97.79 129.54 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a808cec8-2069-4fa7-a33b-d2b63e87564f")
+		(property "Reference" "#PWR018"
+			(at 91.44 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 95.25 129.54 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 97.79 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 97.79 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 97.79 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "bba5107e-bc29-409b-8d27-6d96d4212555")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "#PWR018")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDD")
+		(at 113.03 85.09 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a8611b64-fdf2-4487-94bf-d19e67023c5c")
+		(property "Reference" "#PWR023"
+			(at 106.68 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 110.49 85.09 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 113.03 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 113.03 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 113.03 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "74fab634-2117-48b9-979f-ca3bc6ed6411")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "#PWR023")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 204.47 45.72 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "abf786ee-8f2d-4a01-9a95-135b9142011b")
+		(property "Reference" "#PWR043"
+			(at 204.47 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "iso_+3V3"
+			(at 204.47 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 204.47 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 204.47 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 204.47 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "235445d9-1fe6-493e-9492-01facf95cdd7")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "#PWR043")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 143.51 55.88 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ace302c3-9b57-41a4-bf13-53c394ee98a1")
+		(property "Reference" "#PWR036"
+			(at 149.86 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "iso_GND"
+			(at 150.495 55.88 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 143.51 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 143.51 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b1d5f328-ae46-431b-b72e-7729502540b2")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "#PWR036")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 97.79 52.07 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ae335b50-7f35-494d-a070-a922ed320f98")
+		(property "Reference" "#PWR013"
+			(at 101.6 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 92.075 52.07 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 97.79 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 97.79 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 97.79 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a294a72e-aca2-4ee6-aac5-b8eb11c918f5")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 101.6 149.86 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "ae3fe9af-352d-4861-89e3-35cd7201e439")
+		(property "Reference" "TP17"
+			(at 96.52 149.86 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 93.98 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 101.6 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 101.6 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 101.6 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c3892b77-bcde-4f09-8d71-6ad25802c677")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "TP17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 135.89 24.13 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b5e355d7-a3bd-473b-9cd9-f34d1562306d")
+		(property "Reference" "C8"
+			(at 137.795 18.415 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 138.43 20.32 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 139.7 23.1648 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 135.89 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 135.89 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "44ffa0df-0b9d-4ce4-be0d-1030971b5d41")
+		)
+		(pin "2"
+			(uuid "4d042759-e9d8-4630-9336-da3b8f9ff26c")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDD")
+		(at 113.03 158.75 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b9383d62-3a86-41a4-afa7-2798617a758d")
+		(property "Reference" "#PWR025"
+			(at 106.68 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 110.49 158.75 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 113.03 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 113.03 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 113.03 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "565c1d89-ca3c-4fdc-ba3d-134994742729")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "#PWR025")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 97.79 88.9 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bc4eed94-f6de-4d7a-b05e-b14d7f872745")
+		(property "Reference" "#PWR015"
+			(at 101.6 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 92.075 88.9 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 97.79 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 97.79 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 97.79 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ef96a4ee-d3ff-4ba4-8fdb-856952380260")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "#PWR015")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 114.3 17.78 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c32e53f5-6b51-4af1-bb68-88258a1a6730")
+		(property "Reference" "#PWR027"
+			(at 114.3 21.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 113.665 13.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 114.3 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 114.3 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8de1774b-aadf-4846-9b21-07dace85117e")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "#PWR027")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ISO6760FDWR:ISO6760FDWR")
+		(at 110.49 58.42 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ca2e03a3-1ec8-4978-902d-b4836d016b82")
+		(property "Reference" "U1"
+			(at 131.445 78.105 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "ISO6760FDWR"
+			(at 131.445 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "ISO6760FDWR:ISO6760FDWR"
+			(at 108.458 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/iso6761.pdf"
+			(at 134.62 253.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "Digital Isolators General purpose, 50-Mbps, six-channel (6/0) digital isolator"
+			(at 122.174 96.012 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "2.65"
+			(at 134.62 453.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "595-ISO6760FDWR"
+			(at 134.62 553.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/ISO6760FDWR?qs=Rp5uXu7WBW%252BSQQPdSQAu8A%3D%3D"
+			(at 134.62 653.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Texas Instruments"
+			(at 134.62 753.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "ISO6760FDWR"
+			(at 134.62 853.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "295a42e0-ec1b-4e69-be4c-57f56963b429")
+		)
+		(pin "3"
+			(uuid "99ce7300-a379-4442-9ccf-3fcd0453f640")
+		)
+		(pin "1"
+			(uuid "3692d0f5-4b33-4c8a-908a-e42b9c3c225c")
+		)
+		(pin "16"
+			(uuid "7e14e403-ea54-46e9-ab06-01d4d932007a")
+		)
+		(pin "13"
+			(uuid "31e8c596-7a1f-4fe2-9b11-7cad35c19cb1")
+		)
+		(pin "11"
+			(uuid "8abd6250-5ce5-4606-9452-845e5fb7670c")
+		)
+		(pin "5"
+			(uuid "0f56a88b-ee41-4f86-a2a7-480a01382e07")
+		)
+		(pin "9"
+			(uuid "44e89659-d9e9-47e7-8046-b10fd23b0c88")
+		)
+		(pin "6"
+			(uuid "bdffd354-b5a6-45e9-881d-d1f1c40dbb76")
+		)
+		(pin "15"
+			(uuid "59897b02-8b7c-48fd-9273-a82f38085a68")
+		)
+		(pin "14"
+			(uuid "51c8fa06-c1a5-445c-8dcd-e778da414fef")
+		)
+		(pin "12"
+			(uuid "131c977a-c788-4952-90d2-bb78a7fa6434")
+		)
+		(pin "10"
+			(uuid "b749c45e-cbc5-40cd-b970-045a1709f15a")
+		)
+		(pin "7"
+			(uuid "e69d242b-08e2-4ee4-8946-d27549061257")
+		)
+		(pin "8"
+			(uuid "973ed793-b056-4a9c-a4cd-66b8c9e7fcfc")
+		)
+		(pin "4"
+			(uuid "3c9438ac-21e6-4533-962e-2b317ec4afdc")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 204.47 50.8 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cc78b862-48f2-4702-86ce-a07fdc89e9f9")
+		(property "Reference" "C13"
+			(at 208.28 49.5299 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10u"
+			(at 208.28 52.0699 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 205.4352 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 204.47 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 204.47 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "194487cc-8f55-4355-bdf1-a35d936bc115")
+		)
+		(pin "2"
+			(uuid "26c43d3a-9d7d-4715-8480-35bafc174dbe")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "C13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 138.43 92.71 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "cd91e3b1-312b-480f-a605-b416d47becbd")
+		(property "Reference" "C10"
+			(at 137.795 96.52 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 143.51 96.52 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 142.24 93.6752 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 138.43 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 138.43 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2f3b6ee0-cac8-4ba5-94fe-db29e3d8ee8d")
+		)
+		(pin "2"
+			(uuid "19844370-7746-4371-9999-48df324149d6")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "C10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 139.7 76.2 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "cff748da-6a51-400b-98f1-847023ed7fbd")
+		(property "Reference" "TP19"
+			(at 144.78 76.2 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 147.32 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 139.7 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 139.7 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 139.7 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "24eac9df-1e27-488d-9ea9-841769319cc2")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "TP19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 138.43 55.88 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d9082e46-9924-46d4-b6c7-db6006ec742f")
+		(property "Reference" "C9"
+			(at 137.795 59.69 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 143.51 59.69 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 142.24 56.8452 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 138.43 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 138.43 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7f61d51e-17c0-4448-9aab-e16a82933976")
+		)
+		(pin "2"
+			(uuid "44b44191-6669-4008-96e5-bbbda5943b91")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "C9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 140.97 24.13 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "da37bd67-16fa-4dab-89c0-0662a60038ef")
+		(property "Reference" "#PWR034"
+			(at 147.32 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "iso_GND"
+			(at 147.955 24.13 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 140.97 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 140.97 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 140.97 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "46f8c1ef-f3f4-4f13-9e71-d3f89cfba2c1")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "#PWR034")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 101.6 186.69 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "ddac61ba-0cf9-4e41-b026-527c7d9fba09")
+		(property "Reference" "TP18"
+			(at 96.52 186.69 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 93.98 191.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 101.6 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 101.6 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 101.6 186.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d334f683-cc2d-4a7d-aa19-623e73594f07")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "TP18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 143.51 88.9 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e3434d2c-9ed6-42d6-bdd9-8a5c7c24f81e")
+		(property "Reference" "#PWR037"
+			(at 139.7 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "iso_+3V3"
+			(at 151.13 88.9 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 143.51 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 143.51 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ec17d382-6777-486c-b6bb-e89b911dd0f7")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "#PWR037")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 102.87 92.71 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e4907940-9b1f-4910-9424-330ef3241893")
+		(property "Reference" "C4"
+			(at 103.505 96.52 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 97.79 96.52 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 99.06 93.6752 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 102.87 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 102.87 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e25fdfe3-ee62-4322-b234-d75c90dfbc0e")
+		)
+		(pin "2"
+			(uuid "c397faef-b2ab-41d9-afb6-8ba1a6ba3c7c")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDD")
+		(at 113.03 195.58 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ee541fd3-a727-469d-965a-b8161824df06")
+		(property "Reference" "#PWR026"
+			(at 106.68 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 110.49 195.58 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 113.03 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 113.03 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 113.03 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "82aa8a75-729d-4d39-9171-7f00d1552bc5")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "#PWR026")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 97.79 162.56 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f4f5c40b-0155-4767-8f7d-c6775e3d410d")
+		(property "Reference" "#PWR019"
+			(at 101.6 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 92.075 162.56 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 97.79 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 97.79 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 97.79 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "215841a7-0661-4f1d-95f5-8060c13cab68")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 219.71 45.72 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f4f73758-e189-444e-9bba-565d0eefbb20")
+		(property "Reference" "#PWR045"
+			(at 219.71 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "iso_+3V3"
+			(at 219.71 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 219.71 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 219.71 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 219.71 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1ce5cc78-99d9-4715-ad43-22ea3dfe919d")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "#PWR045")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 138.43 166.37 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f4fb2d0e-1905-4dd7-8c96-9fbe962143f7")
+		(property "Reference" "C12"
+			(at 137.795 170.18 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 143.51 170.18 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 142.24 167.3352 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 138.43 166.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 138.43 166.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "97550a1f-fc06-47f0-beba-cd8aa917c599")
+		)
+		(pin "2"
+			(uuid "4ad5c208-cc79-4a6b-aee1-c28731cae68c")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "C12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 102.87 129.54 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f62dbb9b-082c-4580-be01-398e84c2cc5a")
+		(property "Reference" "C5"
+			(at 103.505 133.35 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 97.79 133.35 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 99.06 130.5052 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 102.87 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 102.87 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4281ed39-3e16-4d5b-8e9e-a61bdfcc9302")
+		)
+		(pin "2"
+			(uuid "4227ceac-2674-40ca-9f50-e282d627edf1")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 128.27 85.09 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f854c209-f2f9-4c78-8fb0-af97c0174a07")
+		(property "Reference" "#PWR030"
+			(at 134.62 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "iso_GND"
+			(at 135.255 85.09 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 128.27 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 128.27 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 128.27 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ab6306c3-21bb-4396-af6a-e278e78f7c0d")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "#PWR030")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 204.47 55.88 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f86c24d8-640f-4952-b782-2f3bb2641261")
+		(property "Reference" "#PWR044"
+			(at 204.47 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "iso_GND"
+			(at 204.47 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 204.47 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 204.47 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 204.47 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "810c54f3-bc4b-4b63-afa0-2e5e291e437c")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "#PWR044")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 139.7 186.69 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "ffcc923c-0b1a-4e94-8c97-badb5008a1d2")
+		(property "Reference" "TP22"
+			(at 144.78 186.69 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 147.32 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 139.7 191.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 139.7 191.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 139.7 186.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d5f9d5ca-fd4e-48c6-be8f-f2ce65ca9d88")
+		)
+		(instances
+			(project "Gadas_MSE_Master_Control"
+				(path "/a34fb744-4f31-49da-b5b6-ad379125001d/ae13c301-364b-4dc8-b44f-6236f5a21827"
+					(reference "TP22")
+					(unit 1)
+				)
+			)
+		)
+	)
+)

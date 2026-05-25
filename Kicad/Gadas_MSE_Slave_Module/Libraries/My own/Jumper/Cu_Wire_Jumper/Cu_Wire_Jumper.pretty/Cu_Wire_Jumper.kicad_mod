@@ -1,0 +1,121 @@
+(footprint "Cu_Wire_Jumper"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "50 A 10AWG Jumper")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "5c485442-ace5-450c-a988-3755768b909f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Cu_Wire_Jumper"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "4e370303-a7d6-48bb-b66c-fe15445b3ee3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fef760a2-116a-49e7-a725-418456eb9131")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dfb2665a-259f-4aaf-949c-575910bf3ba6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole exclude_from_pos_files exclude_from_bom allow_soldermask_bridges)
+	(fp_line
+		(start 0 -34.175)
+		(end 0 34.175)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "e6b67cec-4f29-4f2b-9ff5-523b8a7611d4")
+	)
+	(fp_rect
+		(start -2.4 -36.6)
+		(end 2.4 36.6)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "6acb21ce-3238-45e4-933c-f88bca4e9a40")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "2022eca5-45f3-4239-883a-b25e3d3b9076")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at 0 -34.175)
+		(size 4.5 4.5)
+		(drill 2.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "ce07cbf0-f9b8-4a2f-a07a-114de462833b")
+	)
+	(pad "1" thru_hole roundrect
+		(at 0 34.175)
+		(size 4.5 4.5)
+		(drill 2.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "5876005f-2fe3-45f3-97b1-170fc97b238c")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/Libraries/Misc/Cu_Wire_Jumper/Cu_Wire_Jumper.STEP"
+		(offset
+			(xyz 0 -34.175 -3)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -90)
+		)
+	)
+)
